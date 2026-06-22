@@ -1,0 +1,5 @@
+__pycache__/
+*.py[cod]
+*.tmp.*.pt
+web_app.log
+web_app.err

@@ -1,0 +1,15 @@
+{
+  "best_model_name": "random_forest",
+  "type": "sklearn",
+  "model_path": "models/random_forest_1h.joblib",
+  "threshold": 0.5,
+  "selection_metric": "test_f1_score",
+  "selection_reason": "Modele avec le meilleur F1-score sur le jeu de test.",
+  "test_metrics": {
+    "accuracy": 0.825,
+    "precision": 0.8571428571428571,
+    "recall": 0.8387096774193549,
+    "f1_score": 0.8478260869565217,
+    "roc_auc": 0.8980099502487562
+  }
+}

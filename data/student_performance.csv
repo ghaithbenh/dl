@@ -1,0 +1,801 @@
+student_id,gender,age,study_hours_per_week,attendance_rate,parent_education,internet_access,extracurricular,previous_score,sleep_hours,tutoring_sessions,assignment_completion_rate,motivation_level,learning_style,final_score,passed
+EARLY0001,Female,17,9,85.5,Bachelor,Yes,Yes,74,7.9,2,71.2,High,Practical,69,Yes
+EARLY0002,Female,15,12,58.1,High School,Yes,No,54,8.1,1,88.1,Medium,Visual,43,No
+EARLY0003,Female,19,30,65.3,PhD,Yes,Yes,60,6.6,0,91.1,High,Reading/Writing,79,Yes
+EARLY0004,Male,19,16,74.7,High School,Yes,No,54,9.1,4,92.3,High,Visual,53,Yes
+EARLY0005,Female,20,24,69.8,Master,Yes,No,87,6.7,0,47.6,Low,Mixed,55,Yes
+EARLY0006,Female,20,15,69.7,Master,Yes,No,62,5.9,0,55.7,Low,Reading/Writing,28,No
+EARLY0007,Male,17,5,72.4,High School,Yes,Yes,63,9.4,4,79.9,High,Mixed,57,Yes
+EARLY0008,Male,15,7,79.8,Bachelor,Yes,No,84,9.6,3,80.1,High,Visual,56,Yes
+EARLY0009,Female,19,22,92.1,Master,Yes,No,73,9.7,4,72.3,High,Mixed,96,Yes
+EARLY0010,Female,17,18,91.5,High School,No,Yes,73,6.7,2,80.6,Medium,Reading/Writing,65,Yes
+EARLY0011,Female,15,18,100,Bachelor,Yes,Yes,74,6.8,5,71.4,High,Mixed,91,Yes
+EARLY0012,Male,15,16,97.3,Master,Yes,No,93,7.6,2,63.6,Low,Practical,68,Yes
+EARLY0013,Male,18,14,72.5,PhD,Yes,No,70,6.5,2,91.9,Medium,Practical,60,Yes
+EARLY0014,Female,20,14,90.4,Bachelor,Yes,No,62,5.0,0,75.7,Low,Mixed,40,No
+EARLY0015,Male,16,12,83.1,Master,Yes,No,67,8.4,2,75.5,High,Practical,75,Yes
+EARLY0016,Female,19,0,96.3,High School,Yes,No,38,7.4,4,80.6,Low,Reading/Writing,32,No
+EARLY0017,Female,17,6,75.8,High School,No,No,47,6.1,1,59.8,Medium,Reading/Writing,28,No
+EARLY0018,Female,18,2,100,Master,Yes,No,65,6.4,2,84.7,Medium,Reading/Writing,54,Yes
+EARLY0019,Female,16,12,72.3,High School,No,No,41,8.5,3,51.1,Low,Practical,37,No
+EARLY0020,Male,17,8,91.9,Master,Yes,Yes,57,7.4,4,100,Medium,Visual,70,Yes
+EARLY0021,Male,19,22,60.4,High School,No,No,81,7.0,3,62.4,High,Reading/Writing,59,Yes
+EARLY0022,Male,17,20,82.2,Bachelor,Yes,Yes,58,7.7,0,78.3,High,Visual,67,Yes
+EARLY0023,Male,21,17,68.1,Master,Yes,Yes,69,6.6,0,68.4,Medium,Practical,44,No
+EARLY0024,Male,16,10,66.2,Bachelor,Yes,No,92,8.9,3,85.8,High,Mixed,66,Yes
+EARLY0025,Female,19,8,79.3,Bachelor,Yes,Yes,72,5.5,2,77.0,Medium,Mixed,62,Yes
+EARLY0026,Male,15,0,81.8,Bachelor,Yes,Yes,57,6.1,2,74.6,Medium,Mixed,34,No
+EARLY0027,Female,21,14,90.5,Bachelor,Yes,No,48,7.5,4,64.4,Medium,Mixed,66,Yes
+EARLY0028,Male,17,16,81.0,Master,Yes,Yes,61,7.1,5,66.9,Low,Mixed,62,Yes
+EARLY0029,Male,22,5,70.3,High School,No,Yes,49,6.7,2,64.8,Medium,Reading/Writing,47,No
+EARLY0030,Male,15,15,75.6,High School,Yes,Yes,30,6.1,5,66.5,Low,Visual,40,No
+EARLY0031,Female,18,4,84.2,High School,Yes,Yes,83,6.4,1,80.8,Medium,Reading/Writing,48,No
+EARLY0032,Male,21,12,74.0,Master,Yes,No,73,8.0,1,66.6,Low,Reading/Writing,60,Yes
+EARLY0033,Female,16,5,64.2,High School,Yes,Yes,46,7.0,4,85.5,Medium,Mixed,21,No
+EARLY0034,Male,18,18,77.8,High School,Yes,No,53,6.7,1,76.8,Medium,Visual,42,No
+EARLY0035,Female,15,0,70.3,High School,No,Yes,67,7.6,1,85.9,High,Mixed,50,Yes
+EARLY0036,Female,16,21,65.5,Bachelor,Yes,No,62,6.5,4,80.0,Medium,Reading/Writing,71,Yes
+EARLY0037,Female,17,13,81.0,High School,Yes,Yes,47,7.8,3,74.0,Low,Reading/Writing,46,No
+EARLY0038,Female,16,1,83.0,Master,Yes,No,62,9.3,0,85.5,Medium,Mixed,48,No
+EARLY0039,Female,20,8,73.6,Master,Yes,No,69,7.6,2,76.6,Medium,Mixed,53,Yes
+EARLY0040,Male,16,17,97.5,Bachelor,Yes,Yes,74,6.9,0,83.9,High,Practical,72,Yes
+EARLY0041,Male,18,1,80.7,Master,Yes,No,50,7.5,3,70.1,Low,Practical,36,No
+EARLY0042,Male,19,8,84.6,Bachelor,Yes,Yes,86,7.7,5,82.1,High,Visual,65,Yes
+EARLY0043,Male,16,8,80.2,Bachelor,Yes,Yes,60,7.3,0,81.8,Medium,Mixed,55,Yes
+EARLY0044,Male,20,16,83.4,High School,Yes,Yes,83,7.1,0,69.8,High,Practical,54,Yes
+EARLY0045,Female,19,17,87.2,Bachelor,Yes,Yes,57,6.4,0,64.5,Medium,Reading/Writing,52,Yes
+EARLY0046,Female,19,0,74.3,High School,No,Yes,52,7.5,3,64.8,Medium,Reading/Writing,49,No
+EARLY0047,Male,19,7,61.2,Master,Yes,Yes,59,6.5,1,88.1,Medium,Practical,44,No
+EARLY0048,Male,20,8,68.4,Bachelor,No,No,81,7.5,3,80.7,Medium,Mixed,59,Yes
+EARLY0049,Female,21,19,100,Master,Yes,Yes,55,6.4,4,49.6,Medium,Practical,76,Yes
+EARLY0050,Female,18,16,82.5,High School,Yes,No,63,6.2,0,70.6,Medium,Reading/Writing,50,Yes
+EARLY0051,Female,18,8,83.3,Bachelor,Yes,Yes,72,5.5,3,71.3,Medium,Visual,63,Yes
+EARLY0052,Female,17,19,81.0,Bachelor,No,No,58,8.8,0,80.1,Medium,Practical,50,Yes
+EARLY0053,Female,22,12,90.0,High School,Yes,No,48,6.9,2,94.0,High,Reading/Writing,45,No
+EARLY0054,Female,15,17,70.5,Bachelor,Yes,No,60,6.7,2,94.7,High,Practical,64,Yes
+EARLY0055,Female,19,15,72.1,High School,Yes,Yes,46,6.7,2,73.6,Medium,Practical,38,No
+EARLY0056,Male,18,7,87.1,High School,Yes,Yes,84,6.3,2,75.3,Medium,Visual,53,Yes
+EARLY0057,Male,22,13,85.2,High School,Yes,No,76,6.7,1,83.5,Medium,Visual,60,Yes
+EARLY0058,Female,20,21,78.4,Bachelor,Yes,No,64,5.9,1,74.2,Medium,Reading/Writing,56,Yes
+EARLY0059,Female,22,14,66.4,Bachelor,Yes,Yes,24,7.1,5,74.3,Low,Reading/Writing,41,No
+EARLY0060,Female,19,11,84.8,High School,Yes,No,77,9.3,2,90.3,High,Visual,74,Yes
+EARLY0061,Female,20,8,75.9,Bachelor,Yes,Yes,68,8.0,5,82.2,High,Practical,72,Yes
+EARLY0062,Female,16,11,89.7,PhD,Yes,Yes,68,6.0,3,74.6,Low,Visual,54,Yes
+EARLY0063,Female,15,5,91.8,High School,Yes,No,46,5.0,3,89.4,Medium,Visual,40,No
+EARLY0064,Female,19,10,73.6,Bachelor,Yes,No,40,6.9,2,60.4,Low,Practical,29,No
+EARLY0065,Male,15,15,67.6,High School,Yes,No,51,4.3,4,63.5,Low,Visual,29,No
+EARLY0066,Female,20,12,85.3,Bachelor,Yes,No,58,5.9,4,85.3,High,Visual,58,Yes
+EARLY0067,Male,16,13,72.1,High School,No,Yes,53,6.5,2,59.8,Medium,Reading/Writing,45,No
+EARLY0068,Male,18,14,70.8,Master,Yes,No,85,5.4,2,62.9,High,Reading/Writing,54,Yes
+EARLY0069,Male,19,25,77.4,High School,Yes,No,57,5.0,0,71.1,Medium,Reading/Writing,48,No
+EARLY0070,Female,15,9,67.2,High School,Yes,Yes,70,5.4,2,75.0,Low,Mixed,42,No
+EARLY0071,Male,21,6,64.9,High School,Yes,No,45,6.6,0,87.4,Low,Visual,32,No
+EARLY0072,Female,17,8,99.4,Master,No,Yes,62,8.8,0,61.7,Medium,Mixed,53,Yes
+EARLY0073,Female,16,17,81.1,Master,Yes,No,45,8.3,2,75.4,Medium,Mixed,70,Yes
+EARLY0074,Male,15,10,70.6,Bachelor,No,Yes,94,6.2,2,68.7,Medium,Visual,53,Yes
+EARLY0075,Female,19,12,79.4,High School,Yes,Yes,43,6.5,2,48.2,Low,Mixed,39,No
+EARLY0076,Male,15,25,80.7,High School,No,No,68,6.8,2,73.1,High,Mixed,74,Yes
+EARLY0077,Female,18,15,83.4,PhD,Yes,No,83,7.7,3,63.3,High,Reading/Writing,71,Yes
+EARLY0078,Female,17,13,100,Bachelor,Yes,Yes,69,6.4,2,89.6,High,Visual,85,Yes
+EARLY0079,Female,21,6,84.6,Bachelor,Yes,Yes,98,6.0,2,73.3,High,Mixed,56,Yes
+EARLY0080,Female,21,11,82.0,Bachelor,Yes,Yes,64,8.5,0,78.3,High,Reading/Writing,56,Yes
+EARLY0081,Female,21,11,83.6,Bachelor,Yes,Yes,60,7.5,3,67.8,Medium,Practical,55,Yes
+EARLY0082,Female,16,16,100,High School,Yes,No,40,5.2,4,76.1,High,Reading/Writing,51,Yes
+EARLY0083,Male,16,5,95.5,High School,Yes,No,55,8.9,0,76.2,Low,Practical,35,No
+EARLY0084,Male,18,15,96.5,Master,Yes,No,73,7.7,0,66.1,Medium,Mixed,55,Yes
+EARLY0085,Male,17,17,96.0,High School,Yes,Yes,56,7.5,0,69.9,Medium,Mixed,59,Yes
+EARLY0086,Male,18,15,63.3,High School,No,No,61,8.6,1,63.7,Medium,Reading/Writing,39,No
+EARLY0087,Male,17,14,81.7,High School,Yes,No,52,9.3,3,55.6,Low,Mixed,50,Yes
+EARLY0088,Female,22,5,84.5,High School,Yes,Yes,59,4.3,0,78.1,Medium,Reading/Writing,36,No
+EARLY0089,Female,19,4,80.5,High School,Yes,Yes,54,7.5,3,77.4,High,Visual,64,Yes
+EARLY0090,Male,18,14,66.1,High School,Yes,No,61,6.3,3,100,Medium,Visual,54,Yes
+EARLY0091,Male,20,16,74.4,High School,Yes,No,70,7.6,1,89.9,Medium,Mixed,62,Yes
+EARLY0092,Female,21,12,91.2,Bachelor,No,No,50,7.4,3,78.7,Medium,Practical,64,Yes
+EARLY0093,Female,16,11,71.2,PhD,Yes,No,33,5.2,5,48.5,Low,Practical,29,No
+EARLY0094,Male,17,12,75.0,Master,Yes,Yes,77,7.5,2,79.6,Medium,Practical,58,Yes
+EARLY0095,Male,16,20,61.1,High School,No,Yes,68,7.3,2,100,Medium,Mixed,46,No
+EARLY0096,Female,15,12,89.1,Master,Yes,Yes,68,6.9,1,80.8,Medium,Mixed,55,Yes
+EARLY0097,Female,16,13,75.6,Bachelor,Yes,Yes,72,7.3,3,65.9,High,Practical,81,Yes
+EARLY0098,Female,18,6,93.9,Master,Yes,Yes,43,7.8,4,72.9,Medium,Reading/Writing,50,Yes
+EARLY0099,Male,19,14,85.2,Bachelor,Yes,Yes,71,9.2,3,71.5,Low,Reading/Writing,43,No
+EARLY0100,Male,22,8,76.5,Master,Yes,Yes,71,6.5,3,88.8,Medium,Visual,56,Yes
+EARLY0101,Male,16,1,92.6,High School,No,Yes,70,7.7,3,70.4,High,Practical,52,Yes
+EARLY0102,Female,15,12,64.2,High School,Yes,No,63,7.8,2,59.6,Medium,Reading/Writing,51,Yes
+EARLY0103,Female,21,17,73.8,Master,No,No,68,6.6,0,48.8,Low,Mixed,44,No
+EARLY0104,Female,17,8,86.9,Bachelor,Yes,Yes,60,7.3,4,61.1,Low,Mixed,60,Yes
+EARLY0105,Female,22,0,90.1,High School,Yes,No,79,7.1,3,78.3,Low,Visual,27,No
+EARLY0106,Male,19,16,85.8,High School,Yes,Yes,67,7.8,6,63.8,High,Mixed,63,Yes
+EARLY0107,Female,17,10,79.4,High School,Yes,Yes,49,9.7,3,83.6,Medium,Mixed,53,Yes
+EARLY0108,Female,16,14,73.6,Bachelor,Yes,Yes,54,6.5,3,94.7,Medium,Practical,59,Yes
+EARLY0109,Female,21,9,65.1,High School,No,Yes,72,6.4,2,56.9,Medium,Visual,46,No
+EARLY0110,Male,21,10,69.3,High School,Yes,Yes,79,5.2,3,65.6,High,Reading/Writing,65,Yes
+EARLY0111,Female,19,16,83.9,High School,Yes,No,53,7.5,4,66.4,Medium,Reading/Writing,55,Yes
+EARLY0112,Female,20,21,93.7,High School,Yes,No,69,6.3,3,85.4,High,Mixed,96,Yes
+EARLY0113,Male,18,15,92.7,High School,Yes,Yes,55,6.0,0,87.1,Medium,Visual,42,No
+EARLY0114,Female,16,13,72.2,High School,Yes,No,92,8.1,1,71.2,High,Visual,57,Yes
+EARLY0115,Female,20,9,69.7,Bachelor,No,No,85,7.6,0,54.3,Medium,Reading/Writing,46,No
+EARLY0116,Female,20,9,88.2,PhD,Yes,No,56,6.3,3,77.5,Low,Mixed,46,No
+EARLY0117,Female,19,6,85.8,PhD,Yes,Yes,65,8.0,0,77.8,Medium,Mixed,57,Yes
+EARLY0118,Male,20,14,65.1,Bachelor,Yes,No,44,8.6,2,71.4,Low,Reading/Writing,36,No
+EARLY0119,Male,21,15,81.1,Bachelor,Yes,No,87,6.6,1,57.1,Medium,Mixed,51,Yes
+EARLY0120,Male,18,17,69.5,Bachelor,Yes,No,43,5.7,0,71.6,Medium,Visual,51,Yes
+EARLY0121,Male,18,19,80.8,Bachelor,Yes,No,63,7.3,1,85.1,Medium,Practical,64,Yes
+EARLY0122,Female,17,8,71.0,Master,Yes,No,78,9.2,2,85.7,Medium,Reading/Writing,74,Yes
+EARLY0123,Male,19,6,77.1,High School,Yes,No,66,8.1,0,94.4,Medium,Visual,37,No
+EARLY0124,Female,18,7,74.4,PhD,Yes,Yes,39,6.8,4,62.5,Low,Visual,43,No
+EARLY0125,Male,18,9,72.0,High School,Yes,Yes,45,6.9,3,83.9,Medium,Visual,55,Yes
+EARLY0126,Female,22,16,63.2,Bachelor,No,No,64,6.3,2,69.8,High,Visual,76,Yes
+EARLY0127,Male,22,15,86.3,Bachelor,Yes,No,78,7.3,0,88.3,High,Reading/Writing,70,Yes
+EARLY0128,Male,19,3,74.4,Master,Yes,Yes,74,7.0,4,73.1,Medium,Visual,69,Yes
+EARLY0129,Female,16,17,75.9,Master,Yes,No,44,6.7,2,71.2,Medium,Reading/Writing,56,Yes
+EARLY0130,Female,20,10,86.2,High School,Yes,Yes,70,6.7,0,67.3,Medium,Mixed,32,No
+EARLY0131,Male,18,6,69.9,High School,No,Yes,82,6.6,4,60.7,Medium,Practical,61,Yes
+EARLY0132,Male,18,15,76.6,PhD,No,No,65,9.2,1,75.0,Medium,Visual,69,Yes
+EARLY0133,Male,21,11,68.0,Bachelor,Yes,No,68,8.3,0,90.3,Medium,Visual,55,Yes
+EARLY0134,Female,20,15,93.7,High School,Yes,Yes,54,6.5,3,72.1,Medium,Mixed,39,No
+EARLY0135,Male,16,15,70.0,High School,Yes,No,47,6.8,1,73.9,Low,Visual,35,No
+EARLY0136,Female,19,14,75.9,Bachelor,Yes,Yes,68,7.8,1,86.6,High,Visual,83,Yes
+EARLY0137,Female,22,18,68.2,High School,Yes,Yes,54,6.4,4,82.6,Medium,Reading/Writing,73,Yes
+EARLY0138,Female,16,16,100,High School,Yes,No,74,7.8,4,77.1,High,Reading/Writing,69,Yes
+EARLY0139,Male,16,9,81.6,High School,Yes,Yes,54,6.6,4,56.0,Medium,Visual,41,No
+EARLY0140,Female,22,7,89.8,High School,Yes,No,54,7.2,3,79.1,Medium,Visual,47,No
+EARLY0141,Male,18,13,61.4,Bachelor,No,Yes,78,7.4,4,91.5,Medium,Mixed,51,Yes
+EARLY0142,Male,16,12,85.7,Bachelor,Yes,No,58,8.1,2,48.3,Medium,Visual,62,Yes
+EARLY0143,Male,21,15,73.0,High School,Yes,Yes,35,8.3,4,92.0,Medium,Visual,42,No
+EARLY0144,Female,16,17,71.6,Master,Yes,Yes,74,4.7,0,64.3,High,Visual,67,Yes
+EARLY0145,Female,17,15,67.7,Bachelor,No,Yes,62,5.8,3,59.6,Medium,Mixed,59,Yes
+EARLY0146,Male,21,7,83.0,High School,Yes,No,56,7.4,1,86.6,High,Visual,50,Yes
+EARLY0147,Female,20,14,72.5,Bachelor,Yes,No,63,3.5,0,69.1,Medium,Reading/Writing,33,No
+EARLY0148,Female,21,14,74.9,High School,Yes,No,44,7.1,3,90.3,Medium,Reading/Writing,50,Yes
+EARLY0149,Male,20,7,79.1,High School,Yes,No,54,5.7,3,96.5,Medium,Visual,48,No
+EARLY0150,Female,15,8,77.4,High School,Yes,Yes,71,9.1,5,96.7,High,Reading/Writing,58,Yes
+EARLY0151,Female,21,9,86.9,High School,No,Yes,67,7.2,2,56.1,Medium,Reading/Writing,46,No
+EARLY0152,Female,17,21,85.8,Bachelor,Yes,No,69,7.8,4,74.8,Low,Mixed,68,Yes
+EARLY0153,Female,18,2,77.8,Master,Yes,Yes,46,7.6,1,43.1,Low,Mixed,24,No
+EARLY0154,Male,22,19,79.6,High School,No,No,82,6.5,2,85.6,High,Mixed,71,Yes
+EARLY0155,Male,17,10,70.6,Bachelor,Yes,No,74,8.8,0,65.7,Low,Reading/Writing,46,No
+EARLY0156,Male,19,10,76.5,Bachelor,Yes,Yes,76,7.4,2,73.5,Medium,Practical,62,Yes
+EARLY0157,Male,20,12,81.0,PhD,Yes,Yes,52,5.7,1,70.2,Medium,Reading/Writing,54,Yes
+EARLY0158,Male,17,15,75.8,Bachelor,Yes,No,66,8.5,2,67.5,Medium,Reading/Writing,43,No
+EARLY0159,Female,19,16,56.2,Bachelor,No,No,82,6.2,1,58.1,Medium,Mixed,56,Yes
+EARLY0160,Male,22,15,69.1,Master,Yes,No,76,7.7,1,50.5,Low,Mixed,48,No
+EARLY0161,Female,18,2,86.4,High School,Yes,No,74,6.0,1,60.7,Medium,Reading/Writing,27,No
+EARLY0162,Female,18,7,85.9,PhD,Yes,No,81,5.6,1,62.7,Medium,Practical,56,Yes
+EARLY0163,Female,20,16,71.5,Master,No,No,61,8.1,1,46.4,Medium,Reading/Writing,57,Yes
+EARLY0164,Male,19,10,67.2,High School,Yes,No,50,7.9,3,58.5,Medium,Visual,45,No
+EARLY0165,Female,15,17,84.9,PhD,Yes,No,64,5.4,1,71.3,Medium,Mixed,39,No
+EARLY0166,Male,21,8,61.3,Master,Yes,Yes,73,6.5,0,75.7,Low,Reading/Writing,42,No
+EARLY0167,Female,21,16,78.7,PhD,Yes,Yes,87,6.1,1,60.8,Medium,Mixed,65,Yes
+EARLY0168,Male,21,6,82.6,Bachelor,Yes,Yes,46,6.4,2,77.7,Low,Visual,43,No
+EARLY0169,Male,22,20,61.0,Master,Yes,Yes,68,5.2,3,61.9,Medium,Mixed,69,Yes
+EARLY0170,Male,22,9,80.8,Bachelor,Yes,No,58,7.4,2,58.0,Low,Reading/Writing,23,No
+EARLY0171,Male,21,17,75.7,Bachelor,Yes,No,77,7.1,1,100,High,Reading/Writing,87,Yes
+EARLY0172,Female,21,17,61.8,PhD,No,Yes,84,8.1,4,82.4,High,Practical,77,Yes
+EARLY0173,Male,21,23,76.9,Master,Yes,No,68,7.8,0,53.6,Medium,Mixed,48,No
+EARLY0174,Male,17,7,60.9,High School,Yes,Yes,25,5.2,1,60.4,Low,Mixed,18,No
+EARLY0175,Female,20,6,65.4,Master,Yes,Yes,94,6.8,3,83.5,Medium,Mixed,60,Yes
+EARLY0176,Male,17,19,82.4,High School,Yes,Yes,60,9.1,1,54.6,Low,Mixed,64,Yes
+EARLY0177,Female,21,14,85.9,Bachelor,Yes,No,74,6.8,2,72.3,High,Reading/Writing,56,Yes
+EARLY0178,Female,21,14,92.4,Bachelor,Yes,No,59,7.7,3,88.0,High,Visual,71,Yes
+EARLY0179,Female,15,9,98.5,Bachelor,Yes,No,36,7.2,4,68.5,Medium,Reading/Writing,49,No
+EARLY0180,Male,16,15,79.4,Bachelor,No,No,82,7.6,2,71.1,High,Practical,61,Yes
+EARLY0181,Female,17,7,78.6,High School,No,No,68,6.6,5,58.4,High,Practical,41,No
+EARLY0182,Male,21,17,71.9,High School,Yes,Yes,41,7.3,6,67.2,Low,Reading/Writing,47,No
+EARLY0183,Male,15,18,62.7,Master,Yes,No,58,6.0,1,67.5,High,Visual,58,Yes
+EARLY0184,Female,15,6,61.1,Master,No,Yes,79,8.2,3,63.5,Low,Mixed,41,No
+EARLY0185,Female,15,15,71.7,Bachelor,No,Yes,82,6.0,2,60.9,Low,Mixed,65,Yes
+EARLY0186,Male,21,13,81.5,Bachelor,Yes,Yes,66,6.5,0,77.3,Low,Practical,49,No
+EARLY0187,Female,15,7,76.4,High School,Yes,No,71,6.4,3,78.1,Medium,Practical,44,No
+EARLY0188,Male,19,10,83.7,Bachelor,Yes,No,51,8.3,1,64.6,High,Mixed,61,Yes
+EARLY0189,Female,19,17,65.7,Bachelor,Yes,Yes,45,6.6,0,68.4,Medium,Visual,58,Yes
+EARLY0190,Female,17,10,82.0,Bachelor,Yes,Yes,53,6.2,1,87.6,High,Mixed,42,No
+EARLY0191,Female,21,4,48.6,Bachelor,No,Yes,28,6.3,1,60.5,Low,Visual,12,No
+EARLY0192,Female,20,0,65.2,High School,No,Yes,66,7.6,2,35,Medium,Practical,29,No
+EARLY0193,Female,17,20,72.4,High School,No,Yes,40,5.4,0,65.6,High,Visual,54,Yes
+EARLY0194,Female,16,13,74.9,Bachelor,Yes,Yes,77,7.4,0,64.2,Medium,Practical,63,Yes
+EARLY0195,Female,15,11,74.5,Master,Yes,No,57,5.6,0,75.7,Low,Mixed,28,No
+EARLY0196,Male,20,15,83.6,Bachelor,Yes,Yes,49,8.0,1,74.0,Medium,Practical,62,Yes
+EARLY0197,Female,16,8,79.4,High School,No,No,55,6.2,0,58.6,Low,Mixed,35,No
+EARLY0198,Male,17,26,80.1,Bachelor,Yes,Yes,43,7.1,3,78.5,High,Visual,63,Yes
+EARLY0199,Male,16,9,89.9,High School,Yes,No,43,8.5,1,88.5,Low,Practical,36,No
+EARLY0200,Female,19,13,69.5,High School,Yes,No,24,7.3,2,80.9,Low,Reading/Writing,29,No
+EARLY0201,Male,20,2,76.7,Bachelor,Yes,Yes,81,7.7,2,64.3,Low,Reading/Writing,52,Yes
+EARLY0202,Female,17,22,83.1,Bachelor,Yes,No,65,8.4,0,77.7,Medium,Practical,57,Yes
+EARLY0203,Male,20,4,81.0,Bachelor,Yes,Yes,43,6.1,2,80.3,Low,Practical,38,No
+EARLY0204,Female,17,14,55.7,High School,No,No,30,7.9,3,86.4,Medium,Visual,43,No
+EARLY0205,Male,17,12,86.3,High School,Yes,No,80,6.0,0,65.1,Low,Reading/Writing,44,No
+EARLY0206,Female,17,11,83.7,Bachelor,No,Yes,47,7.0,5,67.7,Medium,Reading/Writing,50,Yes
+EARLY0207,Female,17,13,100,Bachelor,Yes,No,61,7.1,2,70.9,High,Mixed,71,Yes
+EARLY0208,Female,17,9,74.4,Bachelor,Yes,Yes,62,5.7,3,81.8,Medium,Visual,51,Yes
+EARLY0209,Male,21,13,66.1,Master,Yes,No,37,8.3,2,65.6,Low,Practical,32,No
+EARLY0210,Female,19,13,64.0,Master,No,No,93,8.4,4,85.0,High,Mixed,66,Yes
+EARLY0211,Male,18,7,67.3,High School,Yes,No,48,5.6,1,64.6,Medium,Mixed,32,No
+EARLY0212,Female,15,13,79.9,Master,Yes,Yes,81,7.9,2,78.0,High,Visual,68,Yes
+EARLY0213,Female,15,5,83.7,High School,Yes,Yes,72,8.2,2,71.3,Medium,Reading/Writing,53,Yes
+EARLY0214,Female,22,9,86.4,Bachelor,Yes,No,74,6.1,3,84.9,High,Reading/Writing,44,No
+EARLY0215,Female,19,19,82.2,High School,Yes,Yes,83,9.1,2,71.1,High,Practical,83,Yes
+EARLY0216,Male,18,6,69.4,High School,Yes,No,84,7.4,3,98.5,High,Visual,53,Yes
+EARLY0217,Male,19,6,63.6,High School,No,No,62,6.8,2,68.7,Low,Visual,14,No
+EARLY0218,Female,22,7,89.7,High School,Yes,Yes,56,6.1,1,75.2,High,Visual,58,Yes
+EARLY0219,Male,20,1,85.2,Master,No,Yes,84,7.3,2,57.3,Medium,Practical,58,Yes
+EARLY0220,Male,16,3,88.0,Bachelor,Yes,No,68,8.2,4,63.2,Medium,Visual,47,No
+EARLY0221,Male,22,8,70.9,Bachelor,Yes,Yes,52,5.1,1,78.9,Low,Reading/Writing,38,No
+EARLY0222,Male,17,19,72.6,Master,Yes,Yes,44,4.9,2,72.0,Low,Mixed,49,No
+EARLY0223,Male,18,8,69.1,Master,Yes,No,50,6.1,5,58.0,Low,Reading/Writing,35,No
+EARLY0224,Male,18,17,63.5,High School,Yes,No,80,6.0,3,60.9,High,Mixed,53,Yes
+EARLY0225,Female,19,18,66.0,High School,No,No,66,8.4,3,62.1,High,Visual,60,Yes
+EARLY0226,Male,17,5,68.7,High School,No,Yes,64,8.3,3,58.6,Medium,Mixed,34,No
+EARLY0227,Male,22,7,84.6,Master,Yes,No,62,7.3,4,78.1,High,Reading/Writing,62,Yes
+EARLY0228,Female,16,12,86.9,Master,Yes,Yes,61,7.1,3,72.1,Medium,Visual,59,Yes
+EARLY0229,Female,22,24,79.7,High School,Yes,Yes,58,6.6,2,43.8,Low,Visual,36,No
+EARLY0230,Female,22,1,85.6,Bachelor,Yes,Yes,64,9.8,0,79.8,Low,Visual,35,No
+EARLY0231,Female,15,3,81.6,High School,Yes,Yes,69,8.8,4,72.6,High,Reading/Writing,62,Yes
+EARLY0232,Female,19,5,86.3,Master,Yes,Yes,72,7.9,3,80.5,Medium,Reading/Writing,73,Yes
+EARLY0233,Male,17,10,56.1,Bachelor,Yes,Yes,67,5.5,0,88.8,High,Practical,49,No
+EARLY0234,Female,22,4,99.0,Bachelor,Yes,No,61,6.6,0,76.0,Medium,Practical,39,No
+EARLY0235,Male,18,12,79.1,High School,Yes,Yes,84,6.6,0,98.8,High,Practical,65,Yes
+EARLY0236,Female,18,11,71.2,High School,No,No,35,7.4,2,35.8,Low,Reading/Writing,19,No
+EARLY0237,Female,16,5,69.4,High School,Yes,Yes,81,6.4,3,64.2,Medium,Practical,49,No
+EARLY0238,Male,17,6,78.8,Bachelor,No,No,61,8.2,0,48.2,Low,Reading/Writing,30,No
+EARLY0239,Female,16,6,70.6,Bachelor,Yes,No,63,5.0,4,91.3,Medium,Reading/Writing,33,No
+EARLY0240,Male,15,14,62.1,High School,Yes,Yes,45,9.6,3,53.6,Medium,Practical,38,No
+EARLY0241,Female,19,11,74.5,Bachelor,No,Yes,57,7.4,2,81.3,Medium,Mixed,50,Yes
+EARLY0242,Male,19,8,95.4,Bachelor,Yes,No,68,5.9,0,49.3,Low,Visual,41,No
+EARLY0243,Female,18,13,71.5,High School,Yes,Yes,82,8.0,1,100,High,Practical,64,Yes
+EARLY0244,Female,17,11,85.4,High School,Yes,No,48,4.7,5,79.8,High,Practical,55,Yes
+EARLY0245,Female,18,15,83.0,PhD,Yes,No,54,6.7,3,57.0,High,Visual,53,Yes
+EARLY0246,Male,15,20,68.1,Bachelor,No,Yes,54,8.7,1,89.6,Medium,Reading/Writing,56,Yes
+EARLY0247,Female,21,2,88.9,High School,Yes,No,73,6.1,2,56.6,Medium,Visual,35,No
+EARLY0248,Female,16,16,82.8,High School,Yes,No,51,5.9,5,54.5,Low,Practical,25,No
+EARLY0249,Male,16,8,56.6,High School,No,No,43,6.4,1,80.9,Medium,Visual,21,No
+EARLY0250,Female,19,1,74.0,Bachelor,Yes,No,85,7.8,2,82.7,Medium,Visual,46,No
+EARLY0251,Female,15,10,78.6,PhD,Yes,Yes,98,10.0,3,80.9,High,Practical,92,Yes
+EARLY0252,Male,20,3,91.1,High School,Yes,No,43,6.9,3,99.3,High,Mixed,36,No
+EARLY0253,Male,16,7,77.8,Bachelor,Yes,Yes,50,7.7,4,68.5,Low,Reading/Writing,40,No
+EARLY0254,Female,21,11,79.8,High School,Yes,No,77,8.2,5,80.5,High,Practical,65,Yes
+EARLY0255,Female,17,12,100,High School,Yes,Yes,42,7.4,2,62.1,Medium,Mixed,50,Yes
+EARLY0256,Female,20,10,85.2,High School,Yes,Yes,60,7.7,4,70.5,High,Reading/Writing,68,Yes
+EARLY0257,Female,15,5,77.4,Master,Yes,No,88,5.9,1,51.4,Medium,Practical,37,No
+EARLY0258,Male,19,6,57.0,High School,Yes,No,35,7.2,3,61.5,Low,Visual,27,No
+EARLY0259,Male,16,0,88.8,Bachelor,Yes,Yes,71,6.6,4,72.9,Low,Mixed,43,No
+EARLY0260,Female,18,19,66.4,Bachelor,Yes,No,58,7.2,1,74.1,Low,Reading/Writing,33,No
+EARLY0261,Male,20,10,78.2,Bachelor,Yes,Yes,72,8.0,2,78.9,Medium,Mixed,56,Yes
+EARLY0262,Male,15,2,64.2,Master,Yes,Yes,73,7.4,6,73.4,Medium,Practical,52,Yes
+EARLY0263,Male,20,6,76.2,Bachelor,Yes,No,78,7.5,3,100,High,Visual,66,Yes
+EARLY0264,Female,15,11,82.4,Bachelor,No,No,92,7.3,2,72.0,High,Mixed,79,Yes
+EARLY0265,Male,20,1,82.7,High School,Yes,No,62,8.7,0,74.5,Medium,Reading/Writing,48,No
+EARLY0266,Male,21,5,87.6,High School,Yes,No,82,7.4,2,71.2,Medium,Reading/Writing,46,No
+EARLY0267,Male,20,9,83.4,Bachelor,Yes,No,39,8.3,4,78.5,Low,Mixed,49,No
+EARLY0268,Male,15,10,87.5,Master,Yes,No,59,8.0,3,82.0,High,Visual,70,Yes
+EARLY0269,Male,19,1,62.0,High School,Yes,No,70,8.0,1,94.2,High,Reading/Writing,43,No
+EARLY0270,Male,15,16,84.8,Bachelor,Yes,No,59,9.0,2,70.9,Medium,Practical,55,Yes
+EARLY0271,Female,16,13,72.9,Bachelor,Yes,No,72,7.2,0,78.0,Medium,Mixed,49,No
+EARLY0272,Female,21,7,87.2,PhD,Yes,Yes,86,8.5,1,73.7,Medium,Visual,66,Yes
+EARLY0273,Male,21,0,90.5,High School,No,No,63,7.3,1,76.7,Medium,Reading/Writing,52,Yes
+EARLY0274,Male,15,4,85.3,High School,No,No,45,6.3,2,59.2,Low,Visual,24,No
+EARLY0275,Female,21,16,56.6,High School,No,Yes,55,7.0,1,57.3,Medium,Mixed,43,No
+EARLY0276,Female,18,0,75.8,Bachelor,No,Yes,66,6.2,3,41.6,Medium,Mixed,34,No
+EARLY0277,Female,21,22,87.4,High School,Yes,No,69,7.4,0,85.0,Medium,Visual,57,Yes
+EARLY0278,Female,22,6,80.0,High School,Yes,Yes,33,9.9,3,63.3,Medium,Visual,45,No
+EARLY0279,Male,16,7,78.7,Master,Yes,No,58,6.1,4,70.2,Medium,Visual,40,No
+EARLY0280,Male,19,20,79.5,High School,Yes,No,34,6.2,3,94.1,High,Mixed,66,Yes
+EARLY0281,Male,15,14,74.7,Bachelor,Yes,No,77,7.1,2,76.8,Low,Mixed,37,No
+EARLY0282,Male,18,6,80.8,High School,Yes,Yes,36,7.1,5,56.7,Low,Visual,32,No
+EARLY0283,Female,21,9,58.4,Master,Yes,Yes,66,5.7,1,83.6,Low,Mixed,36,No
+EARLY0284,Female,16,13,60.4,High School,Yes,No,23,6.2,3,78.0,Low,Reading/Writing,13,No
+EARLY0285,Female,22,6,69.9,Bachelor,No,No,54,7.0,1,75.6,Medium,Visual,37,No
+EARLY0286,Female,15,16,95.5,High School,Yes,No,63,9.2,2,93.2,High,Practical,64,Yes
+EARLY0287,Female,21,15,76.0,Master,Yes,No,76,7.0,4,80.5,High,Practical,69,Yes
+EARLY0288,Male,20,9,81.2,Master,Yes,Yes,51,7.4,3,68.5,Low,Mixed,51,Yes
+EARLY0289,Female,21,5,80.6,Bachelor,Yes,Yes,81,7.3,4,59.6,Low,Visual,64,Yes
+EARLY0290,Female,19,9,78.1,High School,Yes,No,58,7.0,1,85.4,Medium,Mixed,39,No
+EARLY0291,Male,15,11,68.7,High School,Yes,No,52,6.1,4,91.6,Medium,Mixed,46,No
+EARLY0292,Female,17,19,59.8,High School,Yes,Yes,72,8.0,0,61.5,Low,Mixed,49,No
+EARLY0293,Female,16,9,83.2,Bachelor,Yes,No,82,7.3,3,78.9,Medium,Practical,65,Yes
+EARLY0294,Female,22,26,75.0,Master,No,Yes,90,8.2,1,72.2,High,Visual,75,Yes
+EARLY0295,Male,22,11,93.5,Bachelor,Yes,Yes,79,5.7,2,65.5,Medium,Practical,56,Yes
+EARLY0296,Male,15,13,86.2,High School,Yes,No,87,6.4,3,68.9,High,Practical,67,Yes
+EARLY0297,Male,21,4,72.5,Bachelor,Yes,Yes,35,9.1,1,65.9,Low,Reading/Writing,34,No
+EARLY0298,Female,20,7,97.1,High School,Yes,No,55,7.6,2,37.8,Low,Visual,31,No
+EARLY0299,Male,19,24,81.8,Bachelor,Yes,No,81,6.5,1,80.6,High,Reading/Writing,89,Yes
+EARLY0300,Male,15,19,72.8,High School,Yes,Yes,59,9.5,3,78.1,High,Practical,65,Yes
+EARLY0301,Female,21,16,77.4,High School,Yes,No,63,6.9,2,78.1,Medium,Mixed,48,No
+EARLY0302,Male,18,0,92.8,High School,Yes,Yes,57,7.7,2,81.9,High,Practical,42,No
+EARLY0303,Male,22,26,65.1,Master,Yes,Yes,65,6.2,1,85.1,High,Mixed,73,Yes
+EARLY0304,Male,16,11,88.1,High School,Yes,No,55,6.5,1,71.8,Medium,Mixed,37,No
+EARLY0305,Male,21,7,92.5,Master,Yes,Yes,61,6.0,0,75.3,Medium,Practical,52,Yes
+EARLY0306,Male,22,12,74.9,Master,Yes,No,68,7.2,2,59.7,Medium,Mixed,55,Yes
+EARLY0307,Male,22,11,79.8,High School,Yes,Yes,67,5.8,1,94.4,High,Visual,60,Yes
+EARLY0308,Male,20,10,70.8,High School,Yes,Yes,68,7.6,1,97.4,Medium,Mixed,61,Yes
+EARLY0309,Male,18,14,67.4,High School,No,Yes,55,6.3,1,74.3,High,Visual,61,Yes
+EARLY0310,Male,19,8,86.3,High School,Yes,No,41,6.9,2,64.5,Medium,Visual,36,No
+EARLY0311,Female,21,6,87.4,High School,Yes,No,61,5.2,4,73.7,High,Mixed,54,Yes
+EARLY0312,Female,20,11,56.2,Bachelor,Yes,Yes,44,4.9,5,86.0,Medium,Reading/Writing,40,No
+EARLY0313,Male,22,15,78.6,Bachelor,Yes,Yes,64,6.1,2,75.0,Medium,Practical,50,Yes
+EARLY0314,Male,15,11,84.2,Bachelor,Yes,Yes,37,6.5,2,90.1,Low,Reading/Writing,41,No
+EARLY0315,Female,16,21,90.9,High School,Yes,No,77,7.8,4,86.1,High,Practical,76,Yes
+EARLY0316,Female,18,13,74.5,Bachelor,Yes,No,58,7.7,5,83.8,Medium,Mixed,64,Yes
+EARLY0317,Male,18,35,78.4,Bachelor,Yes,Yes,33,8.9,2,80.3,Medium,Mixed,78,Yes
+EARLY0318,Male,16,15,92.2,High School,Yes,Yes,51,5.5,3,57.9,Medium,Visual,54,Yes
+EARLY0319,Male,17,15,91.9,High School,Yes,No,56,5.7,0,74.8,Medium,Visual,46,No
+EARLY0320,Male,16,15,88.4,Master,Yes,Yes,91,5.7,1,100,High,Mixed,88,Yes
+EARLY0321,Female,21,5,63.1,High School,Yes,No,81,7.5,5,98.6,High,Visual,59,Yes
+EARLY0322,Male,21,9,86.1,Master,No,Yes,61,5.4,0,69.1,Medium,Mixed,37,No
+EARLY0323,Male,20,23,97.5,Bachelor,Yes,No,47,7.6,3,71.5,High,Practical,86,Yes
+EARLY0324,Female,16,10,91.2,High School,Yes,Yes,75,7.9,2,75.8,High,Practical,69,Yes
+EARLY0325,Female,21,13,91.6,High School,Yes,Yes,78,7.4,3,61.5,Medium,Visual,47,No
+EARLY0326,Female,21,13,65.6,High School,Yes,No,54,6.4,3,81.5,Medium,Reading/Writing,41,No
+EARLY0327,Female,22,0,49.6,Bachelor,No,No,80,6.2,0,49.1,Low,Mixed,19,No
+EARLY0328,Male,15,4,45.4,High School,Yes,Yes,34,8.0,2,64.1,Low,Reading/Writing,30,No
+EARLY0329,Female,15,13,90.8,Bachelor,Yes,No,67,6.4,1,89.7,High,Visual,64,Yes
+EARLY0330,Male,19,15,71.2,High School,No,No,47,6.8,4,59.9,Low,Mixed,39,No
+EARLY0331,Male,15,2,74.0,High School,No,No,43,7.2,2,73.7,Low,Reading/Writing,32,No
+EARLY0332,Male,18,5,81.9,High School,Yes,No,65,5.9,3,92.8,High,Mixed,40,No
+EARLY0333,Male,19,15,100,Master,Yes,Yes,71,9.1,2,51.4,High,Reading/Writing,67,Yes
+EARLY0334,Male,20,11,71.5,Bachelor,Yes,No,82,5.5,3,73.4,High,Practical,60,Yes
+EARLY0335,Male,20,15,64.6,PhD,No,No,53,6.8,2,87.7,Medium,Mixed,41,No
+EARLY0336,Male,19,14,88.8,High School,Yes,No,45,8.3,3,68.1,Medium,Visual,64,Yes
+EARLY0337,Female,21,23,89.4,Bachelor,Yes,No,87,5.8,0,93.5,High,Practical,83,Yes
+EARLY0338,Male,17,13,86.0,Bachelor,Yes,Yes,60,7.0,2,84.9,Medium,Visual,61,Yes
+EARLY0339,Male,18,16,78.8,High School,No,No,48,8.4,3,80.6,High,Mixed,56,Yes
+EARLY0340,Male,16,24,54.5,Bachelor,Yes,No,52,7.4,2,67.4,Low,Reading/Writing,42,No
+EARLY0341,Female,22,16,83.8,Bachelor,Yes,Yes,88,6.8,1,92.6,Medium,Reading/Writing,56,Yes
+EARLY0342,Male,21,0,74.5,High School,Yes,Yes,58,5.1,0,73.1,Medium,Mixed,43,No
+EARLY0343,Female,19,16,86.5,Bachelor,Yes,Yes,78,7.5,1,61.8,Medium,Practical,78,Yes
+EARLY0344,Female,20,13,62.3,Bachelor,Yes,No,64,7.0,2,71.2,Medium,Visual,51,Yes
+EARLY0345,Female,19,13,88.3,PhD,Yes,Yes,37,8.4,4,86.7,High,Mixed,66,Yes
+EARLY0346,Female,15,17,74.9,Bachelor,Yes,Yes,56,6.2,2,74.5,Medium,Mixed,47,No
+EARLY0347,Male,21,14,80.6,Master,No,Yes,64,6.5,2,100,High,Mixed,70,Yes
+EARLY0348,Female,18,9,70.8,High School,Yes,Yes,52,6.7,2,82.5,Low,Reading/Writing,26,No
+EARLY0349,Female,17,9,73.6,High School,No,Yes,48,7.6,0,52.5,Low,Practical,23,No
+EARLY0350,Male,17,13,71.0,High School,No,No,43,8.1,2,68.3,Medium,Reading/Writing,60,Yes
+EARLY0351,Female,22,15,75.9,Bachelor,Yes,Yes,54,6.3,3,75.7,Low,Mixed,49,No
+EARLY0352,Male,20,9,97.3,Bachelor,Yes,Yes,59,8.6,2,84.1,High,Mixed,63,Yes
+EARLY0353,Male,21,7,74.9,High School,No,No,36,6.0,4,61.7,Medium,Visual,37,No
+EARLY0354,Female,19,26,86.4,High School,Yes,Yes,85,7.4,1,62.1,High,Mixed,77,Yes
+EARLY0355,Female,20,7,80.8,High School,Yes,Yes,68,7.2,2,62.9,Medium,Visual,47,No
+EARLY0356,Male,15,0,78.4,High School,Yes,Yes,36,5.9,3,72.1,Low,Reading/Writing,11,No
+EARLY0357,Male,19,7,80.6,High School,Yes,No,93,6.2,0,77.5,Low,Practical,39,No
+EARLY0358,Female,16,23,87.2,High School,Yes,Yes,49,9.0,1,78.4,Medium,Visual,59,Yes
+EARLY0359,Female,18,11,88.9,Bachelor,Yes,No,68,8.7,3,82.2,Low,Practical,46,No
+EARLY0360,Female,20,5,90.7,PhD,Yes,No,62,7.3,0,57.5,Low,Mixed,31,No
+EARLY0361,Male,15,21,74.6,Bachelor,Yes,No,78,7.9,5,73.1,Medium,Practical,47,No
+EARLY0362,Male,19,13,77.0,Bachelor,Yes,Yes,88,9.3,1,61.9,Low,Mixed,68,Yes
+EARLY0363,Male,19,20,81.2,High School,Yes,No,79,6.5,0,97.3,High,Practical,71,Yes
+EARLY0364,Male,16,24,85.9,High School,Yes,Yes,59,7.3,5,82.0,High,Visual,81,Yes
+EARLY0365,Female,22,12,85.6,Bachelor,Yes,No,45,5.3,3,73.2,Medium,Visual,49,No
+EARLY0366,Male,21,7,72.2,High School,Yes,Yes,56,6.7,3,66.2,Medium,Practical,46,No
+EARLY0367,Female,16,9,88.3,High School,Yes,No,49,7.5,6,62.4,Medium,Practical,42,No
+EARLY0368,Female,22,13,80.7,High School,Yes,Yes,49,5.6,3,64.0,Medium,Reading/Writing,50,Yes
+EARLY0369,Female,22,1,64.6,High School,Yes,Yes,79,7.8,0,57.4,Medium,Practical,42,No
+EARLY0370,Female,19,15,98.5,PhD,Yes,Yes,66,8.0,3,74.2,Medium,Visual,67,Yes
+EARLY0371,Male,17,17,81.4,High School,Yes,Yes,50,7.1,4,59.7,Low,Mixed,51,Yes
+EARLY0372,Female,16,19,62.9,Bachelor,Yes,No,63,6.2,0,62.2,Low,Mixed,54,Yes
+EARLY0373,Male,18,8,78.6,Master,Yes,No,72,6.4,1,74.1,Medium,Practical,49,No
+EARLY0374,Male,19,9,81.2,Master,Yes,Yes,70,5.7,1,93.3,Medium,Reading/Writing,61,Yes
+EARLY0375,Female,16,11,70.1,Bachelor,Yes,Yes,73,8.2,1,85.1,Medium,Mixed,55,Yes
+EARLY0376,Male,22,10,79.3,High School,Yes,Yes,76,8.1,5,98.0,High,Visual,66,Yes
+EARLY0377,Male,17,27,100,High School,Yes,Yes,85,5.7,2,74.7,High,Practical,92,Yes
+EARLY0378,Male,22,9,87.5,Bachelor,Yes,No,64,8.0,1,64.4,Low,Reading/Writing,50,Yes
+EARLY0379,Female,15,12,65.9,Bachelor,Yes,Yes,83,7.6,1,65.5,Low,Mixed,57,Yes
+EARLY0380,Female,15,7,78.6,High School,Yes,Yes,76,5.5,1,84.3,High,Mixed,56,Yes
+EARLY0381,Male,19,5,53.5,High School,No,No,60,5.0,0,58.4,Low,Practical,30,No
+EARLY0382,Male,17,19,63.9,Bachelor,No,No,68,7.9,2,51.5,Medium,Visual,58,Yes
+EARLY0383,Male,18,4,72.7,High School,Yes,No,62,7.0,0,76.9,Low,Mixed,41,No
+EARLY0384,Male,21,6,66.8,Bachelor,Yes,Yes,82,5.9,1,90.0,Medium,Visual,70,Yes
+EARLY0385,Male,17,13,83.6,High School,Yes,Yes,65,6.8,2,77.5,Medium,Mixed,31,No
+EARLY0386,Male,16,11,70.4,High School,Yes,No,61,8.7,3,73.9,High,Visual,49,No
+EARLY0387,Female,21,7,84.6,Master,Yes,Yes,66,7.1,0,68.8,High,Reading/Writing,48,No
+EARLY0388,Male,15,13,88.1,High School,Yes,No,72,7.6,1,97.5,High,Reading/Writing,59,Yes
+EARLY0389,Male,15,9,67.3,High School,Yes,No,28,9.1,2,52.7,Low,Practical,14,No
+EARLY0390,Male,19,20,67.9,Bachelor,No,No,52,7.9,2,56.9,Low,Mixed,42,No
+EARLY0391,Female,19,4,74.1,High School,Yes,No,56,4.7,1,35,Medium,Practical,20,No
+EARLY0392,Male,18,13,83.2,Bachelor,Yes,No,75,6.7,0,74.2,Medium,Reading/Writing,55,Yes
+EARLY0393,Female,19,9,73.9,High School,Yes,No,43,6.1,2,85.2,Medium,Mixed,23,No
+EARLY0394,Male,20,3,83.8,High School,Yes,No,70,6.1,0,73.3,Medium,Reading/Writing,34,No
+EARLY0395,Female,16,13,81.1,Master,Yes,No,75,5.7,2,64.3,High,Reading/Writing,63,Yes
+EARLY0396,Female,19,8,64.7,High School,Yes,No,42,5.0,4,52.3,Low,Reading/Writing,36,No
+EARLY0397,Male,21,5,71.2,High School,No,Yes,62,6.9,3,48.7,Low,Reading/Writing,46,No
+EARLY0398,Male,16,9,85.7,PhD,Yes,No,71,8.9,3,80.3,Medium,Mixed,54,Yes
+EARLY0399,Female,22,15,89.8,High School,Yes,No,98,7.2,0,83.9,High,Reading/Writing,59,Yes
+EARLY0400,Female,16,1,72.4,High School,No,No,67,7.6,3,56.4,Medium,Practical,47,No
+EARLY0401,Female,16,6,84.5,Bachelor,No,No,41,6.7,3,96.3,High,Mixed,55,Yes
+EARLY0402,Male,22,5,60.1,Bachelor,No,No,56,6.6,0,38.3,Low,Practical,19,No
+EARLY0403,Female,20,10,77.7,High School,Yes,No,67,6.9,2,54.9,Low,Practical,36,No
+EARLY0404,Male,19,11,88.1,Master,Yes,No,68,7.6,1,71.2,High,Visual,62,Yes
+EARLY0405,Female,22,11,99.6,High School,Yes,No,69,7.4,1,69.4,High,Mixed,56,Yes
+EARLY0406,Female,15,3,72.3,Bachelor,Yes,Yes,50,8.5,4,45.3,Low,Practical,25,No
+EARLY0407,Male,19,22,53.6,Bachelor,No,Yes,64,6.2,0,64.8,Medium,Visual,63,Yes
+EARLY0408,Male,21,15,79.4,PhD,Yes,Yes,96,6.5,4,92.2,Medium,Practical,87,Yes
+EARLY0409,Male,15,9,73.3,PhD,No,Yes,69,7.7,1,72.2,Low,Visual,59,Yes
+EARLY0410,Female,21,14,65.8,Bachelor,Yes,No,77,7.8,2,81.0,Medium,Reading/Writing,49,No
+EARLY0411,Male,20,23,81.1,High School,Yes,Yes,56,6.7,2,86.5,High,Visual,59,Yes
+EARLY0412,Male,18,13,91.6,Bachelor,Yes,No,88,7.8,0,100,High,Visual,77,Yes
+EARLY0413,Female,15,0,63.6,High School,Yes,No,54,7.0,2,79.7,Medium,Mixed,43,No
+EARLY0414,Male,16,23,74.9,PhD,Yes,No,52,9.4,1,68.1,High,Practical,60,Yes
+EARLY0415,Female,20,10,83.9,High School,Yes,No,70,7.1,4,74.6,High,Mixed,65,Yes
+EARLY0416,Female,21,0,72.7,Bachelor,Yes,No,55,7.3,1,89.6,Low,Visual,34,No
+EARLY0417,Male,22,11,90.6,Master,Yes,No,67,8.7,0,86.4,High,Visual,65,Yes
+EARLY0418,Female,16,17,82.3,Bachelor,Yes,No,59,8.0,1,89.6,High,Practical,76,Yes
+EARLY0419,Male,16,17,78.2,Master,Yes,Yes,39,8.1,3,63.9,Low,Mixed,50,Yes
+EARLY0420,Female,15,16,67.3,High School,Yes,Yes,66,6.2,0,74.9,Medium,Mixed,66,Yes
+EARLY0421,Male,22,16,95.0,Bachelor,Yes,No,98,6.9,0,94.3,Medium,Mixed,72,Yes
+EARLY0422,Male,19,0,84.2,Master,Yes,Yes,43,5.7,0,86.4,Low,Practical,26,No
+EARLY0423,Female,19,17,77.4,Master,Yes,No,54,6.9,3,79.3,High,Mixed,61,Yes
+EARLY0424,Female,21,7,84.3,High School,Yes,Yes,62,7.4,0,77.5,Medium,Visual,47,No
+EARLY0425,Male,16,24,61.0,Bachelor,Yes,Yes,74,5.9,1,76.7,High,Mixed,75,Yes
+EARLY0426,Female,16,4,70.9,High School,Yes,Yes,48,7.2,3,81.2,Low,Mixed,33,No
+EARLY0427,Male,22,13,83.9,Bachelor,Yes,Yes,71,9.1,0,75.1,Low,Mixed,57,Yes
+EARLY0428,Male,17,14,80.5,Bachelor,Yes,Yes,62,6.8,2,86.4,Medium,Reading/Writing,57,Yes
+EARLY0429,Male,20,5,70.8,High School,Yes,Yes,62,8.0,0,47.9,Low,Visual,37,No
+EARLY0430,Female,21,15,73.0,High School,Yes,No,48,6.5,4,86.1,High,Mixed,54,Yes
+EARLY0431,Male,20,24,83.4,Bachelor,Yes,Yes,74,5.6,4,100,High,Visual,100,Yes
+EARLY0432,Male,16,17,62.3,Bachelor,Yes,Yes,84,6.7,1,52.6,Low,Visual,48,No
+EARLY0433,Male,19,3,86.9,High School,Yes,No,52,8.4,1,100,High,Visual,46,No
+EARLY0434,Female,15,8,66.6,Bachelor,Yes,Yes,51,7.3,2,66.0,Medium,Reading/Writing,45,No
+EARLY0435,Male,22,5,64.3,Bachelor,Yes,No,54,5.4,5,73.1,Medium,Practical,47,No
+EARLY0436,Male,21,13,76.3,Bachelor,Yes,No,42,6.7,3,60.0,Low,Mixed,48,No
+EARLY0437,Female,16,11,79.8,PhD,Yes,No,77,6.2,3,82.2,High,Mixed,80,Yes
+EARLY0438,Female,21,13,71.7,High School,Yes,No,45,7.9,5,73.5,Medium,Reading/Writing,52,Yes
+EARLY0439,Male,21,8,78.4,High School,Yes,No,63,6.1,3,80.7,Low,Visual,43,No
+EARLY0440,Female,19,11,78.7,High School,Yes,Yes,61,7.2,2,76.4,High,Practical,62,Yes
+EARLY0441,Female,20,13,84.5,Master,Yes,Yes,87,7.7,1,69.9,Low,Practical,62,Yes
+EARLY0442,Male,17,17,63.5,High School,No,Yes,47,6.9,2,68.4,Medium,Reading/Writing,63,Yes
+EARLY0443,Female,22,10,58.7,Master,No,No,78,6.8,1,58.8,Medium,Practical,44,No
+EARLY0444,Female,15,13,83.2,High School,Yes,No,53,7.2,4,79.2,High,Visual,58,Yes
+EARLY0445,Female,22,5,67.7,High School,Yes,No,86,6.5,5,82.3,High,Practical,66,Yes
+EARLY0446,Male,18,13,70.6,Master,Yes,No,26,5.9,1,72.7,Low,Mixed,36,No
+EARLY0447,Female,18,12,69.7,High School,Yes,No,54,7.2,3,76.0,Low,Reading/Writing,40,No
+EARLY0448,Female,15,9,80.1,Bachelor,Yes,Yes,70,5.5,0,47.2,Low,Reading/Writing,46,No
+EARLY0449,Male,20,22,90.0,Master,Yes,No,65,7.2,1,67.8,Low,Reading/Writing,57,Yes
+EARLY0450,Male,15,9,70.3,High School,Yes,No,57,7.4,2,75.2,Low,Reading/Writing,36,No
+EARLY0451,Female,16,17,83.0,Bachelor,Yes,Yes,64,7.4,0,73.6,Low,Practical,42,No
+EARLY0452,Male,15,9,83.9,High School,Yes,Yes,65,6.1,0,70.9,Medium,Practical,40,No
+EARLY0453,Male,16,9,85.3,High School,Yes,No,79,8.3,1,76.6,High,Reading/Writing,51,Yes
+EARLY0454,Male,17,18,85.7,Master,Yes,Yes,84,7.4,1,47.2,Medium,Visual,73,Yes
+EARLY0455,Male,21,5,88.5,High School,Yes,Yes,72,8.3,2,78.6,Medium,Reading/Writing,37,No
+EARLY0456,Female,17,14,85.1,High School,Yes,Yes,67,9.7,5,65.5,High,Practical,79,Yes
+EARLY0457,Female,16,22,73.8,Bachelor,Yes,Yes,86,7.0,0,63.9,High,Visual,70,Yes
+EARLY0458,Male,16,22,89.1,Bachelor,Yes,No,62,5.4,3,62.6,High,Mixed,60,Yes
+EARLY0459,Male,21,15,68.0,Bachelor,Yes,Yes,83,7.8,2,51.2,Medium,Practical,58,Yes
+EARLY0460,Female,15,14,77.1,High School,Yes,No,58,8.0,3,58.5,Medium,Reading/Writing,43,No
+EARLY0461,Female,21,9,72.7,High School,No,No,55,7.2,3,81.6,Medium,Mixed,58,Yes
+EARLY0462,Male,19,10,67.7,Master,Yes,Yes,57,6.7,0,81.4,Low,Visual,34,No
+EARLY0463,Female,19,22,87.1,High School,Yes,Yes,47,6.4,2,78.1,Medium,Mixed,61,Yes
+EARLY0464,Male,21,5,58.6,High School,No,No,72,8.7,3,75.5,Medium,Reading/Writing,32,No
+EARLY0465,Female,15,2,72.1,Bachelor,Yes,No,74,7.8,0,100,High,Visual,55,Yes
+EARLY0466,Female,16,6,86.4,High School,Yes,No,69,7.5,4,85.0,High,Mixed,68,Yes
+EARLY0467,Male,21,18,78.6,Bachelor,No,Yes,44,7.1,2,72.0,High,Mixed,63,Yes
+EARLY0468,Male,17,7,83.7,High School,Yes,Yes,88,7.3,0,79.1,Medium,Visual,34,No
+EARLY0469,Female,22,14,87.6,Bachelor,Yes,Yes,70,7.9,1,64.0,Low,Practical,46,No
+EARLY0470,Male,19,16,73.7,Bachelor,Yes,Yes,98,8.4,4,77.3,Medium,Visual,64,Yes
+EARLY0471,Female,22,26,76.8,Master,Yes,No,44,5.1,2,58.0,Low,Visual,65,Yes
+EARLY0472,Male,21,2,100,Bachelor,Yes,Yes,71,7.0,2,86.9,High,Reading/Writing,62,Yes
+EARLY0473,Male,15,22,89.3,Bachelor,Yes,No,98,6.7,3,98.2,High,Mixed,71,Yes
+EARLY0474,Female,18,8,75.7,High School,Yes,Yes,44,8.1,3,66.8,Medium,Reading/Writing,38,No
+EARLY0475,Female,21,11,81.8,High School,Yes,No,76,4.8,2,66.5,High,Reading/Writing,59,Yes
+EARLY0476,Female,20,18,96.2,High School,Yes,Yes,70,7.0,3,97.0,High,Reading/Writing,77,Yes
+EARLY0477,Male,19,13,83.5,High School,Yes,Yes,77,7.4,2,80.8,Medium,Visual,57,Yes
+EARLY0478,Male,15,11,88.2,Bachelor,Yes,No,79,7.0,1,72.0,Medium,Visual,64,Yes
+EARLY0479,Male,22,10,81.0,Bachelor,Yes,No,83,5.8,3,78.9,High,Visual,52,Yes
+EARLY0480,Female,22,1,77.4,Bachelor,Yes,No,95,6.5,5,63.1,High,Practical,57,Yes
+EARLY0481,Female,22,18,69.7,Bachelor,Yes,Yes,69,5.7,1,54.7,Medium,Reading/Writing,57,Yes
+EARLY0482,Male,15,25,80.0,PhD,Yes,Yes,78,7.5,1,59.8,Medium,Reading/Writing,83,Yes
+EARLY0483,Male,21,0,71.4,High School,Yes,No,52,6.8,0,48.4,Low,Mixed,18,No
+EARLY0484,Female,21,7,61.6,High School,No,No,48,5.7,2,35,Low,Practical,30,No
+EARLY0485,Female,22,12,91.8,Bachelor,Yes,No,80,8.5,3,61.9,Medium,Mixed,68,Yes
+EARLY0486,Male,22,12,84.6,High School,Yes,No,82,6.6,1,58.3,High,Reading/Writing,58,Yes
+EARLY0487,Female,18,11,71.1,High School,Yes,No,49,7.7,1,84.1,Medium,Visual,48,No
+EARLY0488,Male,18,11,76.4,Bachelor,Yes,No,56,9.0,3,65.9,Medium,Reading/Writing,45,No
+EARLY0489,Female,20,7,100,Bachelor,Yes,Yes,57,8.0,3,76.0,Medium,Practical,56,Yes
+EARLY0490,Female,15,10,79.8,High School,Yes,Yes,97,7.3,3,68.0,Medium,Reading/Writing,74,Yes
+EARLY0491,Female,17,12,90.3,Bachelor,Yes,No,82,7.4,4,100,High,Mixed,69,Yes
+EARLY0492,Male,19,10,71.5,High School,Yes,No,60,7.0,1,71.2,Medium,Reading/Writing,62,Yes
+EARLY0493,Female,15,6,94.9,High School,Yes,Yes,54,5.6,1,41.2,Medium,Practical,25,No
+EARLY0494,Female,21,16,73.5,Bachelor,Yes,Yes,52,8.0,1,68.6,Medium,Practical,52,Yes
+EARLY0495,Male,19,15,80.9,Bachelor,Yes,Yes,79,8.4,3,78.8,High,Practical,88,Yes
+EARLY0496,Female,22,21,98.1,High School,Yes,Yes,62,9.3,0,89.7,High,Mixed,70,Yes
+EARLY0497,Female,16,15,63.5,High School,Yes,No,83,6.4,1,71.1,Medium,Reading/Writing,40,No
+EARLY0498,Female,21,5,81.5,High School,Yes,No,61,6.5,0,70.4,Medium,Reading/Writing,40,No
+EARLY0499,Male,22,15,74.9,High School,Yes,Yes,83,7.5,0,69.1,Medium,Practical,60,Yes
+EARLY0500,Female,16,10,61.8,Master,No,No,63,4.9,3,78.4,Medium,Visual,52,Yes
+EARLY0501,Male,21,4,88.1,Master,Yes,No,71,6.2,0,58.8,Medium,Mixed,49,No
+EARLY0502,Female,21,16,78.2,High School,Yes,No,80,7.2,4,69.6,High,Mixed,68,Yes
+EARLY0503,Female,18,17,94.1,Master,Yes,No,95,5.4,2,79.4,Medium,Mixed,75,Yes
+EARLY0504,Female,17,11,95.0,High School,Yes,Yes,64,7.3,1,82.0,Medium,Visual,56,Yes
+EARLY0505,Female,22,9,78.2,Master,No,Yes,46,7.1,3,45.5,Low,Reading/Writing,28,No
+EARLY0506,Female,15,15,71.7,Bachelor,Yes,No,94,7.3,3,63.5,High,Practical,85,Yes
+EARLY0507,Female,16,8,95.8,Master,Yes,No,83,8.3,0,94.5,Medium,Reading/Writing,54,Yes
+EARLY0508,Female,20,15,75.4,High School,Yes,Yes,51,8.0,1,83.4,High,Practical,55,Yes
+EARLY0509,Male,20,22,90.1,Master,Yes,Yes,57,9.0,0,77.3,High,Practical,66,Yes
+EARLY0510,Female,15,9,68.6,Bachelor,Yes,No,54,4.3,6,66.6,Medium,Mixed,42,No
+EARLY0511,Male,17,18,98.5,High School,Yes,No,53,5.1,1,88.1,High,Reading/Writing,61,Yes
+EARLY0512,Female,19,9,73.8,Bachelor,Yes,Yes,70,7.4,3,52.3,Low,Reading/Writing,48,No
+EARLY0513,Male,20,19,77.0,High School,Yes,Yes,58,8.1,3,100,High,Practical,52,Yes
+EARLY0514,Female,21,21,79.7,Master,No,Yes,77,4.7,1,80.1,Medium,Mixed,71,Yes
+EARLY0515,Male,18,13,78.6,High School,No,No,60,6.5,1,73.4,Medium,Mixed,57,Yes
+EARLY0516,Male,15,9,75.5,High School,No,Yes,44,5.2,1,82.6,Medium,Visual,36,No
+EARLY0517,Male,16,7,60.6,High School,No,No,65,6.2,0,75.9,Low,Mixed,20,No
+EARLY0518,Female,18,12,83.5,High School,Yes,Yes,68,6.0,0,75.7,Medium,Visual,63,Yes
+EARLY0519,Female,16,23,70.1,Bachelor,No,No,81,4.7,3,62.7,High,Mixed,74,Yes
+EARLY0520,Male,17,2,70.5,Master,Yes,No,49,7.1,2,57.9,Low,Reading/Writing,16,No
+EARLY0521,Female,19,7,59.6,High School,Yes,Yes,86,5.5,2,72.0,Medium,Reading/Writing,46,No
+EARLY0522,Male,20,13,91.6,High School,Yes,No,74,8.8,0,97.8,High,Reading/Writing,60,Yes
+EARLY0523,Female,16,6,82.2,Bachelor,Yes,Yes,85,6.2,1,75.3,High,Practical,53,Yes
+EARLY0524,Male,15,10,83.2,High School,Yes,No,54,7.8,1,62.2,Low,Practical,39,No
+EARLY0525,Male,22,14,67.9,High School,No,Yes,57,8.3,0,60.1,Low,Mixed,50,Yes
+EARLY0526,Female,18,14,76.3,High School,Yes,Yes,79,7.8,4,96.8,High,Practical,73,Yes
+EARLY0527,Male,16,0,83.9,Master,Yes,No,65,5.8,3,68.8,Medium,Mixed,39,No
+EARLY0528,Female,18,24,73.0,Bachelor,Yes,Yes,53,6.2,1,81.6,High,Visual,76,Yes
+EARLY0529,Male,20,0,85.2,Master,Yes,No,56,8.4,3,63.5,Low,Reading/Writing,43,No
+EARLY0530,Male,15,5,84.5,Bachelor,Yes,Yes,63,7.0,1,67.8,Medium,Mixed,57,Yes
+EARLY0531,Female,19,11,85.1,High School,No,Yes,54,8.0,1,55.9,High,Mixed,54,Yes
+EARLY0532,Male,22,13,70.4,Master,Yes,No,63,4.8,4,86.5,Low,Mixed,48,No
+EARLY0533,Male,17,14,72.9,PhD,Yes,No,63,8.4,0,86.0,Medium,Visual,76,Yes
+EARLY0534,Male,17,18,100,High School,Yes,No,68,6.1,0,87.1,High,Mixed,56,Yes
+EARLY0535,Male,18,16,73.0,PhD,Yes,Yes,71,7.2,0,100,High,Practical,75,Yes
+EARLY0536,Female,17,20,56.8,High School,No,No,90,7.5,1,75.6,Medium,Practical,56,Yes
+EARLY0537,Female,22,24,100,High School,Yes,No,60,7.4,0,62.7,High,Reading/Writing,60,Yes
+EARLY0538,Female,22,13,75.8,Master,No,No,75,8.8,0,51.3,Medium,Practical,42,No
+EARLY0539,Male,22,5,80.8,Bachelor,Yes,No,45,8.2,2,61.3,Medium,Visual,50,Yes
+EARLY0540,Male,20,10,90.6,High School,Yes,No,79,7.4,3,73.5,Medium,Mixed,53,Yes
+EARLY0541,Female,20,15,83.3,High School,Yes,No,78,7.6,2,90.5,High,Mixed,78,Yes
+EARLY0542,Female,20,9,57.8,PhD,Yes,Yes,74,7.5,0,50.3,Low,Practical,47,No
+EARLY0543,Female,15,0,74.5,Bachelor,Yes,Yes,45,5.7,5,64.0,Low,Mixed,37,No
+EARLY0544,Female,19,20,68.9,High School,No,Yes,65,7.5,2,87.2,High,Mixed,58,Yes
+EARLY0545,Female,18,5,100,High School,Yes,Yes,81,6.3,0,70.6,Medium,Practical,52,Yes
+EARLY0546,Male,19,9,73.4,High School,No,Yes,81,7.4,1,79.3,Medium,Mixed,62,Yes
+EARLY0547,Male,19,10,55.7,High School,No,No,46,8.1,1,69.7,Medium,Practical,43,No
+EARLY0548,Female,16,14,66.1,Master,Yes,No,39,6.4,3,63.6,Low,Visual,48,No
+EARLY0549,Male,22,20,83.9,Bachelor,Yes,No,65,7.0,0,69.6,Low,Practical,40,No
+EARLY0550,Female,20,22,77.4,Master,Yes,No,69,5.5,0,77.0,Medium,Reading/Writing,63,Yes
+EARLY0551,Male,17,10,74.4,Bachelor,Yes,No,59,7.9,1,73.6,Medium,Reading/Writing,44,No
+EARLY0552,Female,17,14,94.0,Bachelor,Yes,Yes,59,7.5,0,71.9,Medium,Reading/Writing,59,Yes
+EARLY0553,Male,16,12,74.8,High School,Yes,Yes,48,8.2,2,71.3,Low,Reading/Writing,39,No
+EARLY0554,Female,18,11,96.2,High School,Yes,Yes,66,5.6,0,86.0,Medium,Practical,36,No
+EARLY0555,Female,16,23,64.6,Bachelor,Yes,Yes,62,7.6,1,86.3,Medium,Mixed,52,Yes
+EARLY0556,Male,22,13,78.1,Bachelor,Yes,No,78,8.2,0,74.6,Medium,Practical,45,No
+EARLY0557,Female,17,6,98.9,Master,Yes,No,64,7.8,3,63.8,High,Visual,68,Yes
+EARLY0558,Male,19,0,76.6,Master,Yes,No,51,5.9,3,82.0,Medium,Mixed,46,No
+EARLY0559,Female,15,1,91.6,Bachelor,Yes,No,48,5.4,0,67.8,Medium,Reading/Writing,27,No
+EARLY0560,Female,21,17,95.7,Master,Yes,No,83,5.8,3,95.5,High,Reading/Writing,75,Yes
+EARLY0561,Female,21,12,74.6,Bachelor,Yes,No,61,7.8,1,64.2,High,Visual,57,Yes
+EARLY0562,Female,21,6,64.4,High School,Yes,Yes,71,6.4,2,83.7,Medium,Mixed,36,No
+EARLY0563,Male,16,11,79.1,High School,No,No,83,5.7,4,92.0,High,Reading/Writing,66,Yes
+EARLY0564,Female,19,3,100,PhD,Yes,Yes,94,7.5,2,77.0,Medium,Reading/Writing,69,Yes
+EARLY0565,Female,15,7,67.4,High School,Yes,No,48,5.3,3,69.7,Medium,Mixed,35,No
+EARLY0566,Male,18,6,76.4,Master,Yes,Yes,56,7.5,2,83.2,Low,Practical,42,No
+EARLY0567,Female,18,12,42.0,Bachelor,No,Yes,71,8.2,0,70.7,Low,Mixed,50,Yes
+EARLY0568,Male,22,17,78.9,Bachelor,Yes,Yes,85,10.0,2,68.7,Medium,Practical,73,Yes
+EARLY0569,Female,18,4,81.3,High School,Yes,No,58,7.3,2,67.9,Low,Practical,22,No
+EARLY0570,Male,19,4,67.6,Master,Yes,Yes,77,6.0,3,82.9,Medium,Visual,52,Yes
+EARLY0571,Male,19,11,77.2,PhD,No,No,74,7.6,2,73.3,Medium,Reading/Writing,76,Yes
+EARLY0572,Female,17,10,41.1,High School,No,Yes,64,6.9,1,50.9,Medium,Reading/Writing,32,No
+EARLY0573,Female,20,3,89.6,Bachelor,Yes,No,50,7.6,3,73.1,Medium,Mixed,34,No
+EARLY0574,Male,16,9,87.8,Bachelor,Yes,Yes,64,8.2,2,76.5,Medium,Visual,56,Yes
+EARLY0575,Female,19,9,81.0,Master,Yes,No,61,7.4,2,70.3,Low,Practical,59,Yes
+EARLY0576,Male,19,24,100,Bachelor,Yes,No,76,8.8,2,77.4,High,Mixed,83,Yes
+EARLY0577,Male,21,9,58.9,High School,Yes,No,63,7.8,0,66.5,Medium,Mixed,27,No
+EARLY0578,Female,20,7,72.4,Master,Yes,No,68,7.4,0,72.7,Medium,Mixed,48,No
+EARLY0579,Male,16,10,81.4,High School,Yes,Yes,60,9.9,2,78.5,Medium,Practical,60,Yes
+EARLY0580,Female,21,15,71.9,Master,No,No,83,6.8,4,62.9,High,Reading/Writing,77,Yes
+EARLY0581,Female,20,14,81.7,High School,Yes,No,64,5.7,3,85.8,Medium,Practical,40,No
+EARLY0582,Male,22,7,74.0,Bachelor,Yes,No,69,6.7,0,61.6,Medium,Visual,50,Yes
+EARLY0583,Female,18,10,82.1,High School,Yes,No,59,7.3,4,86.1,Medium,Mixed,46,No
+EARLY0584,Male,19,15,59.2,High School,No,Yes,75,5.8,2,54.9,Medium,Reading/Writing,40,No
+EARLY0585,Male,15,16,83.1,Master,Yes,No,71,7.4,1,79.8,Medium,Visual,72,Yes
+EARLY0586,Male,21,11,66.5,Bachelor,No,Yes,35,5.5,4,77.5,Medium,Practical,55,Yes
+EARLY0587,Male,16,12,95.7,Bachelor,Yes,Yes,63,7.8,2,85.1,High,Mixed,70,Yes
+EARLY0588,Female,15,8,99.0,Bachelor,Yes,Yes,51,7.4,1,47.5,Medium,Practical,42,No
+EARLY0589,Male,16,3,59.5,Master,No,Yes,74,7.5,2,59.3,Low,Visual,41,No
+EARLY0590,Female,17,14,83.1,High School,Yes,Yes,36,7.5,0,72.6,Medium,Visual,36,No
+EARLY0591,Male,17,13,87.8,High School,Yes,Yes,58,5.0,2,64.1,Medium,Visual,59,Yes
+EARLY0592,Male,20,16,72.3,Bachelor,No,No,46,4.7,4,59.5,Low,Practical,34,No
+EARLY0593,Female,16,18,80.6,Bachelor,No,Yes,71,7.5,1,75.5,Medium,Visual,60,Yes
+EARLY0594,Female,21,4,86.1,Bachelor,Yes,Yes,77,7.4,1,85.3,Medium,Reading/Writing,60,Yes
+EARLY0595,Male,22,16,82.7,Bachelor,No,No,49,7.0,5,51.1,Medium,Reading/Writing,51,Yes
+EARLY0596,Female,20,15,71.5,High School,Yes,Yes,34,7.1,2,81.2,Medium,Reading/Writing,43,No
+EARLY0597,Female,19,15,87.8,High School,Yes,Yes,62,7.4,4,67.2,High,Reading/Writing,64,Yes
+EARLY0598,Female,16,9,70.7,High School,Yes,No,64,8.7,2,69.9,High,Reading/Writing,67,Yes
+EARLY0599,Male,15,0,71.7,High School,Yes,Yes,67,9.4,0,35,Low,Visual,28,No
+EARLY0600,Female,17,21,60.8,PhD,No,No,75,6.0,4,96.7,High,Visual,81,Yes
+EARLY0601,Male,21,14,97.2,Master,Yes,Yes,67,7.1,2,55.6,Low,Mixed,66,Yes
+EARLY0602,Female,16,17,79.1,Bachelor,Yes,Yes,75,6.9,3,69.4,Medium,Reading/Writing,75,Yes
+EARLY0603,Female,17,12,80.6,High School,Yes,No,57,5.0,0,51.1,Medium,Mixed,34,No
+EARLY0604,Male,19,16,77.2,High School,Yes,Yes,40,8.3,1,100,Medium,Practical,47,No
+EARLY0605,Male,21,6,89.0,Bachelor,Yes,Yes,82,9.5,3,42.5,Medium,Visual,68,Yes
+EARLY0606,Female,15,7,76.9,High School,No,No,50,9.8,4,50.8,Low,Mixed,24,No
+EARLY0607,Female,22,1,87.8,High School,Yes,No,49,6.6,3,95.6,High,Visual,57,Yes
+EARLY0608,Male,18,9,77.7,High School,No,No,78,6.3,0,52.4,Medium,Visual,39,No
+EARLY0609,Female,20,14,100,High School,Yes,No,49,6.7,0,67.3,Medium,Mixed,39,No
+EARLY0610,Male,16,14,70.7,High School,Yes,No,61,9.2,0,63.0,Medium,Mixed,31,No
+EARLY0611,Male,19,16,77.2,Bachelor,No,No,56,6.4,0,100,High,Practical,48,No
+EARLY0612,Female,19,22,100,Master,Yes,Yes,84,7.5,1,71.9,High,Visual,74,Yes
+EARLY0613,Female,15,14,75.1,High School,No,Yes,68,8.6,3,95.3,High,Visual,81,Yes
+EARLY0614,Female,16,10,74.2,Bachelor,Yes,No,67,7.6,1,81.2,Low,Mixed,37,No
+EARLY0615,Male,20,13,75.0,Bachelor,Yes,No,77,7.2,1,79.2,High,Visual,63,Yes
+EARLY0616,Female,19,5,67.5,Bachelor,No,No,77,6.7,3,70.4,Medium,Mixed,50,Yes
+EARLY0617,Male,21,21,79.2,Master,No,No,46,9.6,4,61.3,High,Practical,63,Yes
+EARLY0618,Female,15,18,71.2,Bachelor,Yes,No,86,6.7,2,85.4,Low,Visual,70,Yes
+EARLY0619,Male,21,11,74.4,Bachelor,No,Yes,73,7.2,0,65.4,Low,Mixed,48,No
+EARLY0620,Male,17,2,81.1,High School,Yes,Yes,70,7.0,3,82.3,High,Visual,50,Yes
+EARLY0621,Male,19,15,69.8,High School,Yes,No,62,7.0,3,97.3,High,Mixed,65,Yes
+EARLY0622,Female,15,22,63.2,Master,Yes,No,67,7.0,2,70.3,Medium,Practical,62,Yes
+EARLY0623,Female,21,0,76.4,High School,Yes,Yes,20,6.9,1,69.3,Low,Mixed,10,No
+EARLY0624,Male,15,3,93.4,Bachelor,Yes,Yes,78,8.5,0,90.8,Medium,Reading/Writing,70,Yes
+EARLY0625,Male,18,15,94.7,Bachelor,Yes,No,69,7.8,2,92.1,High,Visual,67,Yes
+EARLY0626,Female,15,15,79.3,Bachelor,Yes,Yes,67,9.1,0,70.8,Medium,Mixed,68,Yes
+EARLY0627,Male,18,20,85.2,Bachelor,Yes,Yes,78,7.4,1,73.9,High,Visual,66,Yes
+EARLY0628,Male,20,3,76.5,Bachelor,Yes,Yes,41,7.8,2,78.7,Low,Visual,31,No
+EARLY0629,Male,16,17,84.6,High School,Yes,No,36,6.6,3,86.5,Medium,Visual,42,No
+EARLY0630,Female,22,4,57.4,Bachelor,Yes,No,40,4.3,3,71.7,Medium,Visual,34,No
+EARLY0631,Female,21,15,93.6,Bachelor,Yes,Yes,65,8.0,4,89.9,High,Practical,78,Yes
+EARLY0632,Male,19,5,57.6,Bachelor,No,No,69,6.7,2,53.9,Medium,Visual,52,Yes
+EARLY0633,Female,20,5,83.7,PhD,Yes,Yes,66,7.6,4,86.5,Medium,Practical,59,Yes
+EARLY0634,Female,20,3,97.4,High School,Yes,No,85,6.6,0,74.4,Medium,Visual,44,No
+EARLY0635,Female,18,14,51.7,Bachelor,No,Yes,61,8.3,1,57.6,Medium,Visual,73,Yes
+EARLY0636,Male,21,12,81.1,Master,Yes,Yes,76,7.8,1,76.5,Medium,Mixed,64,Yes
+EARLY0637,Female,17,12,78.0,High School,Yes,Yes,59,8.0,0,87.5,Medium,Visual,42,No
+EARLY0638,Male,21,11,80.4,High School,Yes,No,47,6.8,3,75.9,Medium,Practical,49,No
+EARLY0639,Female,15,20,86.4,Bachelor,Yes,No,45,8.5,4,81.6,Medium,Visual,65,Yes
+EARLY0640,Female,22,8,71.1,Bachelor,No,Yes,76,6.8,1,94.7,Medium,Practical,54,Yes
+EARLY0641,Female,22,10,72.2,Bachelor,Yes,Yes,58,8.2,2,72.7,Low,Reading/Writing,42,No
+EARLY0642,Male,19,0,73.3,Bachelor,Yes,No,79,5.0,0,88.5,Low,Visual,32,No
+EARLY0643,Male,17,20,91.9,High School,Yes,No,41,5.7,2,88.6,Medium,Reading/Writing,63,Yes
+EARLY0644,Female,20,8,87.5,High School,Yes,Yes,43,6.5,1,68.4,Medium,Practical,43,No
+EARLY0645,Female,18,12,83.4,Bachelor,Yes,Yes,65,8.1,0,73.1,Medium,Practical,55,Yes
+EARLY0646,Male,18,24,79.4,PhD,Yes,No,40,7.3,2,89.1,Medium,Mixed,67,Yes
+EARLY0647,Male,21,15,79.2,Master,Yes,No,49,7.8,1,49.3,Low,Visual,46,No
+EARLY0648,Female,18,20,56.8,Bachelor,Yes,No,65,6.5,3,75.4,Low,Mixed,52,Yes
+EARLY0649,Male,17,3,48.9,Bachelor,No,No,86,8.7,0,80.4,High,Practical,55,Yes
+EARLY0650,Male,19,8,91.8,High School,Yes,Yes,52,8.2,2,95.4,High,Visual,68,Yes
+EARLY0651,Male,15,24,82.0,High School,Yes,No,78,7.7,1,85.9,High,Reading/Writing,72,Yes
+EARLY0652,Male,15,10,77.8,High School,Yes,No,73,6.1,4,85.0,Medium,Visual,50,Yes
+EARLY0653,Female,22,4,93.7,High School,No,Yes,74,7.0,2,58.0,Medium,Mixed,47,No
+EARLY0654,Male,20,14,89.9,High School,Yes,Yes,69,7.2,5,84.6,High,Mixed,81,Yes
+EARLY0655,Female,18,10,83.5,Bachelor,Yes,Yes,77,7.0,3,55.5,High,Mixed,62,Yes
+EARLY0656,Female,21,13,79.8,Bachelor,Yes,No,56,7.0,4,75.7,Medium,Visual,56,Yes
+EARLY0657,Female,20,9,90.6,High School,Yes,No,79,8.2,0,51.8,Medium,Practical,57,Yes
+EARLY0658,Female,19,12,83.8,Bachelor,Yes,No,70,8.3,3,100,High,Visual,78,Yes
+EARLY0659,Female,21,6,65.2,Master,Yes,No,63,5.8,1,69.6,Low,Reading/Writing,44,No
+EARLY0660,Female,17,10,75.2,Bachelor,No,No,81,4.6,4,84.5,Medium,Mixed,56,Yes
+EARLY0661,Female,20,11,84.2,Master,Yes,Yes,63,7.2,0,77.8,Medium,Practical,52,Yes
+EARLY0662,Male,21,8,86.2,Bachelor,Yes,Yes,90,7.5,2,79.9,Medium,Reading/Writing,64,Yes
+EARLY0663,Male,15,15,64.8,Master,Yes,No,52,8.2,3,80.3,Medium,Visual,55,Yes
+EARLY0664,Male,21,7,80.4,High School,Yes,No,65,7.7,2,61.9,High,Practical,46,No
+EARLY0665,Male,17,14,91.4,Bachelor,Yes,No,88,6.4,3,100,Medium,Reading/Writing,64,Yes
+EARLY0666,Female,20,24,78.8,Bachelor,Yes,No,85,5.2,0,84.0,High,Visual,75,Yes
+EARLY0667,Male,17,5,79.8,Master,No,No,79,5.1,0,82.3,Medium,Practical,33,No
+EARLY0668,Male,22,8,78.7,High School,Yes,No,49,4.6,2,79.6,Low,Reading/Writing,35,No
+EARLY0669,Female,17,5,79.4,High School,Yes,No,65,5.9,4,74.8,High,Visual,52,Yes
+EARLY0670,Female,15,18,43.8,High School,No,No,62,5.7,0,71.1,Medium,Reading/Writing,34,No
+EARLY0671,Female,19,20,84.5,Master,Yes,No,71,3.6,2,68.5,High,Mixed,70,Yes
+EARLY0672,Female,15,15,77.9,Master,Yes,No,63,7.1,0,49.3,Medium,Reading/Writing,58,Yes
+EARLY0673,Female,21,19,75.5,Bachelor,Yes,Yes,66,7.9,1,76.9,Medium,Reading/Writing,63,Yes
+EARLY0674,Female,20,13,88.3,Bachelor,Yes,Yes,62,6.1,1,82.5,High,Visual,67,Yes
+EARLY0675,Female,20,7,55.9,High School,Yes,No,20,6.5,0,50.9,Low,Mixed,3,No
+EARLY0676,Male,21,10,79.1,Bachelor,Yes,Yes,82,5.3,3,68.8,Medium,Reading/Writing,41,No
+EARLY0677,Male,16,11,85.7,High School,No,Yes,74,7.1,0,74.1,High,Visual,59,Yes
+EARLY0678,Female,16,24,89.2,Master,Yes,Yes,74,5.4,3,62.7,High,Practical,86,Yes
+EARLY0679,Male,22,11,77.2,Bachelor,Yes,No,71,8.0,1,60.4,High,Mixed,74,Yes
+EARLY0680,Female,18,14,83.9,Bachelor,Yes,Yes,67,7.2,0,57.2,Medium,Mixed,68,Yes
+EARLY0681,Male,21,24,90.9,Master,Yes,No,88,7.5,6,75.7,High,Mixed,76,Yes
+EARLY0682,Female,21,18,69.9,PhD,Yes,No,58,9.1,4,69.6,Medium,Mixed,61,Yes
+EARLY0683,Male,18,2,74.3,Bachelor,Yes,No,62,6.4,1,44.4,Medium,Practical,28,No
+EARLY0684,Female,21,15,62.6,Bachelor,No,No,68,6.9,3,71.4,Low,Visual,43,No
+EARLY0685,Male,20,12,81.9,High School,No,Yes,70,7.3,2,66.7,Medium,Reading/Writing,44,No
+EARLY0686,Female,21,15,76.1,High School,Yes,Yes,45,6.9,2,63.3,Low,Mixed,48,No
+EARLY0687,Male,15,14,85.6,Master,Yes,No,82,9.0,2,79.6,Medium,Visual,68,Yes
+EARLY0688,Female,15,11,79.0,PhD,No,No,66,6.9,2,59.0,Low,Visual,40,No
+EARLY0689,Male,22,18,64.4,Master,No,No,60,6.0,3,65.2,Medium,Visual,64,Yes
+EARLY0690,Male,17,21,79.2,Master,Yes,No,69,7.9,3,84.5,High,Visual,91,Yes
+EARLY0691,Female,19,21,91.7,PhD,Yes,No,79,8.9,1,85.3,High,Practical,64,Yes
+EARLY0692,Male,22,11,91.1,Bachelor,No,No,67,5.9,1,57.1,Medium,Reading/Writing,45,No
+EARLY0693,Female,18,12,69.4,Bachelor,Yes,No,70,7.9,0,70.4,Medium,Practical,64,Yes
+EARLY0694,Female,22,0,91.0,High School,Yes,Yes,76,8.3,2,77.6,High,Mixed,56,Yes
+EARLY0695,Female,21,8,69.9,PhD,Yes,Yes,55,7.9,1,76.9,Medium,Mixed,59,Yes
+EARLY0696,Female,19,7,85.1,Master,Yes,No,72,8.2,0,69.1,Medium,Reading/Writing,63,Yes
+EARLY0697,Female,15,17,80.9,Bachelor,No,No,76,8.9,1,78.2,High,Mixed,80,Yes
+EARLY0698,Male,15,6,98.8,PhD,Yes,Yes,91,7.6,1,56.6,Medium,Visual,68,Yes
+EARLY0699,Male,21,22,78.5,Bachelor,Yes,Yes,56,6.6,4,73.0,Medium,Practical,60,Yes
+EARLY0700,Female,21,14,81.1,High School,Yes,Yes,68,8.1,2,53.4,Medium,Mixed,58,Yes
+EARLY0701,Male,21,16,82.6,High School,Yes,No,57,4.3,2,76.6,Medium,Practical,35,No
+EARLY0702,Male,15,10,82.9,High School,Yes,Yes,63,5.5,1,79.1,High,Mixed,48,No
+EARLY0703,Female,18,15,77.3,Bachelor,Yes,No,79,5.5,4,96.2,High,Reading/Writing,69,Yes
+EARLY0704,Male,15,16,66.0,Bachelor,Yes,Yes,77,7.0,2,50.7,High,Visual,45,No
+EARLY0705,Female,16,8,63.5,Bachelor,Yes,No,43,8.4,1,59.9,Medium,Visual,37,No
+EARLY0706,Female,18,10,69.6,Bachelor,No,Yes,59,6.4,0,61.1,Medium,Visual,42,No
+EARLY0707,Male,19,13,74.9,High School,No,Yes,44,8.4,4,76.7,Low,Reading/Writing,47,No
+EARLY0708,Male,16,17,69.8,Bachelor,Yes,Yes,98,6.7,4,81.3,High,Mixed,81,Yes
+EARLY0709,Male,17,4,52.7,High School,Yes,Yes,51,5.5,2,70.8,Medium,Reading/Writing,37,No
+EARLY0710,Male,18,12,74.9,High School,Yes,No,96,5.8,1,78.0,High,Mixed,65,Yes
+EARLY0711,Female,22,12,68.7,PhD,No,No,81,6.5,3,59.4,Medium,Reading/Writing,58,Yes
+EARLY0712,Male,19,14,91.7,Bachelor,Yes,No,59,5.5,1,100,High,Practical,74,Yes
+EARLY0713,Female,22,12,84.8,Master,Yes,Yes,37,5.2,4,61.2,Medium,Practical,49,No
+EARLY0714,Male,17,10,73.9,Master,Yes,Yes,82,8.0,1,53.1,Low,Mixed,59,Yes
+EARLY0715,Female,21,15,92.3,Bachelor,Yes,Yes,57,6.9,0,63.9,Low,Practical,52,Yes
+EARLY0716,Male,17,11,86.7,PhD,Yes,No,86,8.3,4,100,High,Practical,69,Yes
+EARLY0717,Male,20,9,78.3,High School,Yes,Yes,67,6.7,1,78.8,Medium,Mixed,41,No
+EARLY0718,Female,19,13,71.1,Master,Yes,Yes,44,6.8,1,68.7,Low,Mixed,38,No
+EARLY0719,Male,21,13,84.5,High School,Yes,Yes,36,6.6,2,69.6,Medium,Visual,42,No
+EARLY0720,Male,17,3,85.7,Bachelor,Yes,Yes,65,7.7,0,82.9,Medium,Mixed,47,No
+EARLY0721,Male,22,11,78.9,Master,Yes,No,67,7.3,0,69.9,Medium,Practical,37,No
+EARLY0722,Female,18,18,88.2,Master,Yes,No,85,6.9,2,72.8,Medium,Visual,59,Yes
+EARLY0723,Male,22,8,60.1,High School,No,Yes,65,6.6,3,63.1,Medium,Mixed,48,No
+EARLY0724,Female,18,10,66.3,Bachelor,No,Yes,86,8.5,3,83.6,High,Visual,67,Yes
+EARLY0725,Female,16,0,83.9,Bachelor,Yes,Yes,46,8.0,2,67.6,Low,Practical,26,No
+EARLY0726,Female,19,15,74.5,Bachelor,Yes,No,52,6.3,1,92.0,Medium,Visual,47,No
+EARLY0727,Female,16,22,100,Bachelor,Yes,Yes,98,5.5,0,62.1,Medium,Visual,66,Yes
+EARLY0728,Female,21,9,84.0,Bachelor,No,Yes,81,7.9,3,50.4,Medium,Visual,67,Yes
+EARLY0729,Male,22,12,66.1,Master,No,No,64,6.9,2,69.3,High,Practical,60,Yes
+EARLY0730,Male,16,16,75.4,High School,Yes,No,67,7.9,1,76.0,Medium,Visual,68,Yes
+EARLY0731,Female,21,18,90.0,Master,Yes,No,44,9.0,0,46.2,Low,Practical,54,Yes
+EARLY0732,Male,21,14,69.6,Master,No,No,73,8.6,3,67.3,High,Practical,67,Yes
+EARLY0733,Female,15,20,58.5,Bachelor,No,No,64,5.4,2,61.8,Low,Practical,53,Yes
+EARLY0734,Female,17,17,78.5,Bachelor,Yes,No,75,5.6,2,67.8,High,Visual,79,Yes
+EARLY0735,Female,18,9,91.9,High School,Yes,No,66,5.5,1,100,High,Practical,59,Yes
+EARLY0736,Female,22,21,77.9,Bachelor,Yes,No,68,7.9,3,78.9,High,Mixed,68,Yes
+EARLY0737,Male,22,2,65.4,High School,Yes,No,60,9.1,3,48.8,Medium,Practical,37,No
+EARLY0738,Female,22,11,65.5,PhD,Yes,No,47,7.2,2,45.3,Low,Mixed,39,No
+EARLY0739,Male,22,1,66.1,Bachelor,No,Yes,71,8.7,3,75.1,High,Practical,60,Yes
+EARLY0740,Male,16,7,72.2,High School,Yes,No,48,6.9,0,54.8,Low,Practical,20,No
+EARLY0741,Female,15,13,68.1,Master,Yes,Yes,83,7.2,3,84.8,Medium,Reading/Writing,66,Yes
+EARLY0742,Male,17,18,77.0,Bachelor,Yes,Yes,81,6.8,4,74.4,High,Practical,79,Yes
+EARLY0743,Male,21,11,61.8,PhD,No,Yes,51,8.4,4,69.4,Low,Visual,39,No
+EARLY0744,Female,19,21,86.9,Master,Yes,Yes,77,7.1,1,78.6,Medium,Practical,61,Yes
+EARLY0745,Male,16,13,87.2,High School,Yes,Yes,79,6.7,3,84.9,High,Practical,55,Yes
+EARLY0746,Female,20,13,66.6,High School,Yes,No,41,7.0,3,60.3,Medium,Reading/Writing,38,No
+EARLY0747,Female,16,0,72.8,Bachelor,Yes,No,70,8.1,0,78.7,Low,Practical,31,No
+EARLY0748,Female,17,19,89.2,Bachelor,Yes,Yes,49,7.7,2,76.3,Medium,Mixed,64,Yes
+EARLY0749,Male,18,14,93.8,Bachelor,Yes,No,76,8.6,3,79.2,High,Mixed,73,Yes
+EARLY0750,Male,16,22,72.9,High School,No,Yes,85,5.8,4,74.8,High,Mixed,68,Yes
+EARLY0751,Male,20,14,76.1,High School,Yes,Yes,60,7.6,1,49.6,Low,Visual,35,No
+EARLY0752,Female,22,22,68.4,Master,No,Yes,59,7.9,3,83.6,High,Practical,62,Yes
+EARLY0753,Female,22,9,69.4,Bachelor,No,No,67,8.7,1,57.4,Medium,Reading/Writing,57,Yes
+EARLY0754,Female,17,6,72.3,High School,No,Yes,35,7.5,4,63.9,Medium,Visual,48,No
+EARLY0755,Male,19,15,53.0,High School,No,Yes,53,6.0,2,75.2,Medium,Visual,48,No
+EARLY0756,Female,16,13,68.8,High School,Yes,No,59,5.8,1,68.3,Medium,Reading/Writing,27,No
+EARLY0757,Male,15,1,79.3,Bachelor,Yes,Yes,66,6.1,1,59.8,Medium,Practical,38,No
+EARLY0758,Female,18,25,83.3,High School,Yes,No,70,8.6,2,43.8,Medium,Visual,75,Yes
+EARLY0759,Male,20,10,79.2,High School,Yes,Yes,90,5.8,0,84.5,Medium,Mixed,59,Yes
+EARLY0760,Male,18,6,62.1,High School,Yes,Yes,64,7.1,4,78.1,High,Mixed,35,No
+EARLY0761,Male,19,10,75.1,Master,Yes,No,61,5.9,1,67.1,Medium,Practical,48,No
+EARLY0762,Female,15,12,81.7,PhD,Yes,No,61,7.1,3,66.8,High,Reading/Writing,82,Yes
+EARLY0763,Female,19,9,56.0,Bachelor,No,No,34,6.8,1,45.2,Low,Mixed,15,No
+EARLY0764,Male,22,8,69.3,High School,Yes,No,73,7.9,0,46.7,Low,Visual,24,No
+EARLY0765,Female,17,15,55.8,Master,No,No,61,7.0,1,54.4,Low,Reading/Writing,40,No
+EARLY0766,Male,15,20,89.5,Master,Yes,Yes,86,5.6,1,44.8,Medium,Reading/Writing,66,Yes
+EARLY0767,Male,20,15,92.2,Master,Yes,No,73,7.9,3,76.6,High,Reading/Writing,89,Yes
+EARLY0768,Female,19,11,78.2,High School,Yes,No,79,7.8,2,58.0,Low,Practical,31,No
+EARLY0769,Male,17,1,87.8,High School,Yes,Yes,63,8.4,2,58.5,Low,Practical,30,No
+EARLY0770,Female,17,17,61.9,Bachelor,Yes,No,37,6.3,3,42.5,Low,Practical,25,No
+EARLY0771,Male,20,7,80.4,Master,Yes,No,71,6.9,0,87.7,Medium,Reading/Writing,59,Yes
+EARLY0772,Female,20,13,76.2,Bachelor,Yes,Yes,57,6.7,0,83.3,Low,Mixed,41,No
+EARLY0773,Male,20,17,86.2,Bachelor,Yes,No,61,5.0,4,68.3,High,Practical,78,Yes
+EARLY0774,Female,16,18,59.9,Bachelor,No,No,76,6.9,3,86.1,Low,Mixed,56,Yes
+EARLY0775,Male,18,11,82.9,High School,Yes,No,37,7.2,4,65.3,Medium,Visual,44,No
+EARLY0776,Female,15,4,97.4,Bachelor,Yes,No,73,7.1,0,81.7,Medium,Practical,57,Yes
+EARLY0777,Male,21,29,80.0,Master,Yes,Yes,94,5.5,2,83.8,High,Practical,88,Yes
+EARLY0778,Male,20,18,76.7,Master,Yes,No,65,7.9,1,99.0,High,Reading/Writing,75,Yes
+EARLY0779,Female,17,17,86.1,High School,Yes,Yes,57,6.2,2,78.5,Medium,Mixed,49,No
+EARLY0780,Female,17,3,49.1,High School,Yes,Yes,44,6.9,2,83.8,Low,Mixed,24,No
+EARLY0781,Male,18,21,79.1,High School,Yes,Yes,55,7.4,3,97.3,High,Visual,69,Yes
+EARLY0782,Female,19,15,95.1,High School,Yes,No,81,7.8,1,78.2,High,Reading/Writing,71,Yes
+EARLY0783,Male,17,9,75.6,Master,Yes,No,51,6.9,5,78.2,Low,Visual,45,No
+EARLY0784,Male,18,3,75.4,Bachelor,Yes,No,84,7.5,2,74.6,Medium,Visual,53,Yes
+EARLY0785,Female,16,7,84.5,Bachelor,Yes,Yes,92,8.0,0,79.5,Medium,Practical,62,Yes
+EARLY0786,Male,21,16,90.4,High School,Yes,Yes,57,8.0,4,66.3,High,Reading/Writing,72,Yes
+EARLY0787,Female,15,14,79.2,High School,Yes,Yes,35,9.4,2,78.6,High,Visual,50,Yes
+EARLY0788,Male,20,11,93.3,High School,Yes,Yes,25,5.5,1,65.1,Low,Practical,27,No
+EARLY0789,Female,20,15,66.6,High School,No,No,69,8.5,3,65.7,High,Mixed,69,Yes
+EARLY0790,Female,15,20,66.3,Master,Yes,No,65,8.4,2,81.0,Low,Visual,57,Yes
+EARLY0791,Male,17,14,100,High School,Yes,Yes,51,6.7,3,90.8,Medium,Visual,61,Yes
+EARLY0792,Male,20,14,64.6,Bachelor,Yes,No,47,8.0,0,54.5,Low,Mixed,53,Yes
+EARLY0793,Male,21,12,99.3,Bachelor,Yes,Yes,78,5.0,4,72.1,High,Reading/Writing,66,Yes
+EARLY0794,Female,19,23,75.0,Bachelor,No,No,46,8.2,4,86.5,High,Mixed,70,Yes
+EARLY0795,Female,22,12,67.4,Bachelor,Yes,No,60,5.7,4,83.1,Medium,Mixed,43,No
+EARLY0796,Male,20,15,100,High School,Yes,Yes,80,8.8,3,63.2,High,Practical,70,Yes
+EARLY0797,Male,16,4,83.0,High School,Yes,No,63,7.7,0,69.7,Medium,Practical,36,No
+EARLY0798,Female,19,14,78.1,Bachelor,Yes,No,66,6.6,2,63.7,Medium,Visual,47,No
+EARLY0799,Male,21,11,55.8,Bachelor,No,Yes,50,6.7,4,75.3,High,Reading/Writing,56,Yes
+EARLY0800,Female,15,14,76.1,Bachelor,Yes,No,82,8.3,4,69.7,Medium,Reading/Writing,72,Yes

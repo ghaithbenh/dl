@@ -1,0 +1,108 @@
+{
+  "requested_hours": 1.0,
+  "epochs_completed": 2,
+  "best_validation_f1": 0.9115646258503401,
+  "best_model": {
+    "best_model_name": "random_forest",
+    "type": "sklearn",
+    "model_path": "models/random_forest_1h.joblib",
+    "threshold": 0.5,
+    "selection_metric": "test_f1_score",
+    "selection_reason": "Modele avec le meilleur F1-score sur le jeu de test.",
+    "test_metrics": {
+      "accuracy": 0.825,
+      "precision": 0.8571428571428571,
+      "recall": 0.8387096774193549,
+      "f1_score": 0.8478260869565217,
+      "roc_auc": 0.8980099502487562
+    }
+  },
+  "model_comparison": {
+    "neural_network_mlp": {
+      "type": "torch",
+      "validation_metrics": {
+        "accuracy": 0.8984375,
+        "precision": 0.9305555555555556,
+        "recall": 0.8933333333333333,
+        "f1_score": 0.9115646258503401,
+        "roc_auc": 0.9388679245283019
+      },
+      "test_metrics": {
+        "accuracy": 0.81875,
+        "precision": 0.8404255319148937,
+        "recall": 0.8494623655913979,
+        "f1_score": 0.8449197860962567,
+        "roc_auc": 0.8868560423688013
+      },
+      "model_path": "models/student_mlp_1h_best.pt",
+      "description": "Reseau de neurones MLP PyTorch pour alerte academique"
+    },
+    "logistic_regression": {
+      "type": "sklearn",
+      "validation_metrics": {
+        "accuracy": 0.8828125,
+        "precision": 0.9054054054054054,
+        "recall": 0.8933333333333333,
+        "f1_score": 0.8993288590604027,
+        "roc_auc": 0.9411320754716981
+      },
+      "test_metrics": {
+        "accuracy": 0.81875,
+        "precision": 0.8478260869565217,
+        "recall": 0.8387096774193549,
+        "f1_score": 0.8432432432432433,
+        "roc_auc": 0.9232867918472156
+      },
+      "model_path": "models/logistic_regression_1h.joblib",
+      "description": "Regression logistique, modele lineaire interpretable"
+    },
+    "random_forest": {
+      "type": "sklearn",
+      "validation_metrics": {
+        "accuracy": 0.8125,
+        "precision": 0.8311688311688312,
+        "recall": 0.8533333333333334,
+        "f1_score": 0.8421052631578947,
+        "roc_auc": 0.919622641509434
+      },
+      "test_metrics": {
+        "accuracy": 0.825,
+        "precision": 0.8571428571428571,
+        "recall": 0.8387096774193549,
+        "f1_score": 0.8478260869565217,
+        "roc_auc": 0.8980099502487562
+      },
+      "model_path": "models/random_forest_1h.joblib",
+      "description": "Random Forest, ensemble d'arbres de decision"
+    }
+  },
+  "features_used": [
+    "age",
+    "study_hours_per_week",
+    "attendance_rate",
+    "previous_score",
+    "sleep_hours",
+    "tutoring_sessions",
+    "assignment_completion_rate",
+    "gender",
+    "parent_education_level",
+    "internet_access",
+    "extracurricular",
+    "motivation_level",
+    "learning_style"
+  ],
+  "excluded_columns": [
+    "student_id",
+    "final_score",
+    "passed"
+  ],
+  "target_rule": "passed = 1 si final_score >= 50, sinon 0",
+  "config": {
+    "hours": 1.0,
+    "batch_size": 32,
+    "learning_rate": 0.001,
+    "weight_decay": 0.0005,
+    "checkpoint_every": 1,
+    "max_epochs": 2
+  }
+}
